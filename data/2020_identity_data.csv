@@ -1,0 +1,1237 @@
+male,age,region,education,income,employment,party,ideology,democratic,conservative,hostile1,hostile2,hostile3,econ_past,econ_future,north,immigration_economy,immigration_society,redistribution1,redistribution2,redistribution3
+1,43,Seoul,5,6,Regular,Democratic,10,8,2,4,4,4,2,3,1,1,2,3,3,3
+0,43,Other,6,4,Non-regular,Other,2,8,1,2,2,2,2,4,3,4,4,4,3,3
+1,37,Seoul,5,7,Regular,Independent,5,6,2,3,4,4,3,2,3,2,3,3,3,3
+1,33,Seoul,5,7,Self-employed or family,Independent,5,5,5,5,5,5,3,3,1,1,1,4,4,4
+0,30,Other,5,8,Regular,Other,7,6,5,3,2,2,3,3,3,4,4,4,4,4
+0,34,Yeongnam,4,6,Regular,Conservative,10,0,10,4,4,4,2,1,2,2,2,4,3,3
+0,39,Seoul,5,11,Regular,Independent,5,4,3,2,2,2,2,2,2,2,2,2,2,3
+0,46,Honam,5,4,Regular,Democratic,5,5,5,3,3,2,2,2,3,4,3,3,3,3
+1,54,Other,5,8,Regular,Democratic,2,9,0,4,4,4,4,4,3,4,3,4,4,4
+1,47,Seoul,4,3,Other not employed,Democratic,0,7,3,4,4,4,1,1,4,1,1,4,4,4
+0,37,Seoul,5,4,Regular,Democratic,0,8,5,4,4,4,2,2,4,3,3,3,2,3
+1,41,Honam,3,5,Regular,Democratic,3,9,5,4,4,4,3,2,1,2,2,3,3,2
+1,52,Other,3,6,Non-regular,Democratic,0,5,0,5,5,5,1,1,1,1,1,4,1,4
+1,38,Seoul,4,5,Non-regular,Other,7,8,9,3,4,2,4,4,2,3,4,2,3,2
+1,38,Other,3,1,Other not employed,Democratic,5,4,0,4,3,4,2,3,1,2,1,3,3,3
+0,48,Seoul,5,10,Regular,Democratic,3,7,4,2,4,2,2,2,4,3,3,3,2,3
+0,36,Seoul,5,5,Regular,Democratic,2,9,0,3,3,4,4,4,4,3,3,4,4,4
+0,36,Yeongnam,5,6,Regular,Conservative,5,0,5,3,2,1,1,1,2,3,3,1,1,2
+0,44,Seoul,6,6,Self-employed or family,Other,7,5,3,2,3,4,4,4,2,3,3,2,3,2
+1,47,Honam,3,6,Regular,Democratic,6,7,8,4,4,2,3,4,2,4,4,2,3,3
+1,41,Other,5,6,Regular,Independent,6,2,5,4,3,3,2,2,2,3,3,2,2,3
+1,44,Seoul,5,10,Regular,Democratic,2,7,2,4,4,3,2,4,3,3,3,3,3,2
+1,29,Seoul,5,6,Regular,Democratic,3,9,0,5,5,5,5,5,3,1,1,4,3,4
+1,61,Seoul,6,11,Other not employed,Other,3,5,0,3,3,3,2,2,3,4,4,4,3,3
+1,41,Yeongnam,4,5,Regular,Other,3,4,6,4,2,2,5,4,2,4,2,2,3,3
+1,27,Yeongnam,5,2,Non-regular,Independent,5,2,7,3,2,4,3,3,4,3,3,3,3,4
+0,41,Seoul,3,9,Regular,Democratic,5,5,4,3,3,3,2,3,3,4,3,3,3,2
+1,53,Other,5,7,Regular,Conservative,5,0,5,3,3,3,2,3,2,4,2,3,3,4
+0,30,Other,5,6,Regular,Democratic,4,7,5,4,4,2,2,3,2,3,2,3,2,4
+0,46,Seoul,3,8,Other not employed,Independent,3,2,2,4,4,4,2,3,3,4,4,3,3,3
+0,50,Seoul,4,1,Unemployed,Independent,,5,3,4,4,3,1,2,2,3,3,2,2,2
+1,52,Other,5,6,Self-employed or family,Other,4,0,1,4,3,2,1,3,2,2,2,3,3,2
+1,42,Other,5,5,Regular,Democratic,4,6,4,3,4,4,2,3,2,3,4,3,2,2
+0,30,Yeongnam,5,6,Regular,Democratic,5,5,0,4,1,1,3,3,3,4,3,3,3,3
+0,48,Seoul,5,7,Regular,Other,2,6,1,2,3,3,2,3,4,4,3,4,3,4
+0,27,Seoul,5,3,Regular,Independent,,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,51,Seoul,6,11,Regular,Other,5,5,0,3,3,3,2,3,3,3,2,3,3,3
+0,24,Seoul,5,8,Student,Independent,4,5,4,2,2,2,3,3,3,4,4,3,3,3
+0,35,Yeongnam,5,4,Regular,Democratic,4,5,4,2,2,2,2,3,3,2,3,3,3,2
+1,53,Other,5,5,Regular,Democratic,5,6,4,3,3,3,3,3,4,3,3,3,3,3
+1,42,Seoul,5,6,Regular,Democratic,5,8,0,3,3,3,2,2,3,4,4,4,3,3
+0,72,Seoul,4,7,Regular,Democratic,4,8,1,4,4,3,2,2,3,4,4,3,3,3
+0,39,Seoul,5,6,Regular,Democratic,4,5,5,3,3,3,1,1,1,1,1,1,2,3
+0,40,Other,5,6,Regular,Democratic,5,5,5,3,3,3,3,3,3,3,3,3,2,3
+1,44,Yeongnam,5,4,Regular,Independent,5,0,2,3,3,3,2,3,2,2,2,3,3,2
+0,32,Yeongnam,5,1,Unemployed,Independent,5,7,0,1,1,1,3,4,3,2,3,4,3,3
+0,33,Honam,5,3,Non-regular,Democratic,5,4,0,1,1,1,3,5,3,3,2,3,2,1
+1,33,Yeongnam,5,5,Regular,Democratic,2,6,2,4,3,4,3,2,3,3,3,4,3,3
+1,46,Other,5,11,Regular,Other,3,9,0,3,3,3,4,4,2,4,2,3,3,3
+0,37,Seoul,5,6,Regular,Independent,5,6,7,3,2,2,3,3,3,3,2,2,2,3
+0,38,Seoul,3,2,Non-regular,Democratic,8,8,0,5,5,5,1,1,2,2,2,3,2,2
+1,41,Other,5,6,Regular,Democratic,2,8,2,4,3,4,3,4,2,3,4,4,3,4
+0,47,Other,5,6,Other not employed,Other,6,3,5,3,3,2,2,2,2,2,2,3,2,3
+1,47,Other,4,5,Regular,Democratic,1,9,0,2,3,2,2,4,4,3,4,4,4,4
+0,29,Yeongnam,4,7,Regular,Independent,5,5,4,1,1,1,2,3,2,3,3,3,2,2
+0,57,Other,4,11,Other not employed,Democratic,5,7,0,4,4,3,1,1,2,4,1,4,2,2
+0,60,Yeongnam,5,4,Regular,Conservative,6,5,6,3,3,3,3,2,3,3,4,2,2,3
+1,51,Seoul,5,6,Regular,Democratic,6,6,3,4,3,3,2,2,2,3,3,3,2,3
+0,59,Other,6,7,Regular,Conservative,9,0,9,2,3,3,2,3,3,4,1,3,3,3
+0,64,Other,4,3,Other not employed,Democratic,2,8,1,4,4,3,2,4,3,2,3,3,2,4
+0,42,Other,6,8,Regular,Democratic,3,6,0,2,2,2,2,5,4,4,4,3,3,2
+0,27,Seoul,4,6,Regular,Independent,5,6,1,4,3,2,1,1,1,3,3,4,3,4
+0,34,Other,5,5,Regular,Democratic,3,7,4,3,4,3,3,4,3,2,2,4,4,4
+0,50,Seoul,3,7,Regular,Other,8,0,5,3,3,3,2,3,1,3,4,2,2,3
+1,39,Seoul,6,7,Regular,Democratic,5,6,4,2,3,2,2,4,3,3,3,3,3,2
+1,40,Honam,5,6,Self-employed or family,Democratic,4,8,0,4,3,3,2,4,3,3,3,3,3,2
+1,31,Seoul,5,4,Other not employed,Conservative,8,2,8,3,4,2,1,1,2,3,4,2,1,3
+0,45,Seoul,5,6,Other not employed,Democratic,4,7,2,4,4,4,3,4,3,3,2,3,2,3
+0,60,Other,3,4,Other not employed,Independent,6,3,4,3,3,2,2,3,3,4,3,3,2,3
+1,39,Other,6,5,Non-regular,Democratic,4,6,4,2,3,2,3,4,3,4,3,4,3,4
+1,72,Honam,5,4,Other not employed,Democratic,1,9,4,3,4,4,2,4,3,3,2,4,3,3
+0,38,Seoul,4,4,Regular,Independent,5,3,0,1,1,1,3,3,2,2,1,4,3,1
+0,43,Seoul,4,7,Regular,Conservative,7,1,5,4,5,5,1,1,1,1,5,1,1,4
+0,51,Other,5,5,Other not employed,Other,5,5,5,3,3,3,3,3,4,3,3,3,3,3
+1,59,Other,5,5,Other not employed,Independent,5,5,4,3,3,3,2,2,2,4,4,4,3,3
+1,59,Seoul,3,11,Regular,Democratic,5,8,1,3,2,3,3,3,3,3,3,3,3,3
+1,51,Other,4,3,Other not employed,Democratic,5,5,0,4,4,4,1,1,4,1,2,4,4,4
+1,45,Seoul,5,7,Regular,Other,8,6,7,2,4,3,2,3,2,3,3,2,2,2
+0,39,Yeongnam,5,7,Regular,Democratic,4,8,1,4,2,4,2,2,3,3,2,3,3,3
+1,36,Honam,5,5,Regular,Democratic,1,9,0,4,4,3,4,3,3,3,2,2,2,2
+1,46,Other,5,4,Regular,Democratic,5,10,0,2,3,4,3,3,3,4,3,3,2,3
+1,35,Other,5,2,Self-employed or family,Other,5,0,1,5,5,4,1,1,1,4,3,1,1,2
+0,31,Other,5,3,Regular,Other,4,4,0,3,1,1,1,2,3,4,3,3,3,3
+0,28,Other,6,3,Non-regular,Independent,5,0,0,3,3,3,1,1,3,4,4,3,3,3
+0,40,Honam,5,6,Non-regular,Democratic,2,7,0,3,3,3,3,3,3,3,3,3,3,3
+1,54,Yeongnam,5,6,Regular,Conservative,5,5,5,4,3,4,3,3,2,3,3,2,2,3
+1,51,Honam,4,6,Regular,Democratic,0,10,0,4,4,4,2,3,4,2,2,4,4,4
+1,38,Other,3,1,Regular,Independent,,5,5,2,2,3,2,2,3,3,3,2,3,3
+0,41,Seoul,5,5,Regular,Democratic,5,5,0,2,1,1,3,3,3,2,4,2,4,4
+1,47,Seoul,3,4,Self-employed or family,Democratic,4,7,4,3,2,2,2,4,3,3,3,4,3,3
+1,38,Other,5,3,Regular,Independent,5,5,5,3,3,2,2,3,2,3,4,3,3,4
+0,39,Seoul,4,7,Non-regular,Democratic,3,7,5,3,3,2,3,4,3,3,3,3,3,3
+0,61,Seoul,6,5,Other not employed,Independent,5,2,3,3,4,2,1,1,1,3,2,2,1,4
+0,36,Seoul,5,5,Regular,Independent,,5,5,3,3,3,2,2,3,2,3,3,3,3
+1,48,Other,5,6,Self-employed or family,Independent,5,0,0,3,3,3,3,3,2,3,3,2,2,2
+1,43,Seoul,5,7,Regular,Democratic,0,9,3,4,4,3,4,4,2,5,5,2,2,2
+0,40,Seoul,5,8,Regular,Conservative,10,0,9,4,4,4,1,1,1,2,1,1,1,1
+1,77,Honam,5,6,Other not employed,Independent,5,0,1,3,3,2,1,1,2,4,4,4,1,3
+0,27,Other,5,4,Unemployed,Independent,5,5,5,3,3,3,2,2,3,3,3,3,1,4
+0,35,Seoul,5,8,Regular,Other,7,3,4,4,3,2,2,2,1,2,3,3,2,2
+1,47,Yeongnam,4,2,Regular,Other,5,5,3,3,3,3,2,2,2,3,3,3,2,3
+0,30,Seoul,5,8,Regular,Democratic,5,7,0,2,2,2,3,3,3,3,2,4,3,3
+1,49,Yeongnam,6,5,Regular,Democratic,5,8,8,3,3,3,2,2,3,3,3,2,2,3
+0,41,Other,4,3,Self-employed or family,Democratic,5,6,2,2,3,3,3,3,3,3,2,3,2,3
+1,49,Other,5,6,Regular,Other,5,5,0,4,4,4,1,1,2,4,3,3,3,3
+1,47,Seoul,5,5,Regular,Other,2,6,2,4,3,2,1,2,4,5,4,3,3,3
+0,29,Seoul,3,5,Self-employed or family,Democratic,6,6,6,4,2,4,3,2,3,3,2,2,3,2
+0,29,Seoul,5,5,Regular,Democratic,1,9,2,4,2,2,2,4,3,1,2,3,3,3
+1,59,Other,4,11,Regular,Other,5,2,6,4,4,4,2,3,1,3,2,4,2,3
+1,41,Other,6,4,Regular,Democratic,3,7,2,4,3,3,3,3,3,3,4,3,3,4
+0,46,Other,5,2,Self-employed or family,Other,4,7,0,3,3,3,2,2,3,4,3,3,3,3
+1,36,Seoul,5,8,Regular,Democratic,4,7,0,4,4,2,2,3,3,4,4,3,3,3
+0,40,Seoul,6,9,Regular,Democratic,5,5,5,3,3,3,3,3,2,2,1,3,3,4
+1,42,Other,4,4,Self-employed or family,Independent,,4,0,4,4,4,2,3,2,3,2,4,3,4
+1,60,Seoul,5,11,Regular,Democratic,3,7,1,5,4,5,2,4,3,4,4,3,3,3
+0,39,Seoul,6,11,Self-employed or family,Democratic,5,5,2,4,4,3,4,4,3,3,2,3,2,2
+0,49,Seoul,3,3,Non-regular,Independent,,5,5,4,4,3,2,3,2,3,3,2,2,3
+0,36,Other,5,5,Regular,Conservative,7,0,7,4,4,4,1,1,2,4,3,3,3,3
+1,48,Seoul,5,9,Regular,Other,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,30,Seoul,5,3,Regular,Democratic,3,6,1,2,2,1,3,3,4,2,2,2,3,4
+0,24,Honam,3,3,Regular,Independent,7,6,7,3,3,3,3,3,4,5,2,2,3,2
+0,26,Other,4,5,Regular,Democratic,5,5,5,3,3,3,3,2,3,4,4,2,2,2
+0,28,Yeongnam,5,6,Regular,Other,2,5,0,1,1,1,3,3,2,1,2,2,3,3
+0,26,Seoul,5,9,Regular,Independent,3,5,5,2,3,2,4,4,3,2,3,3,2,2
+1,38,Seoul,3,6,Other not employed,Other,3,4,2,2,3,4,2,4,3,3,2,2,1,2
+1,61,Other,4,8,Regular,Other,5,4,2,3,3,3,1,4,2,3,2,4,3,1
+1,61,Yeongnam,3,8,Regular,Independent,6,0,5,3,4,5,1,1,4,3,3,3,2,3
+0,28,Seoul,5,9,Regular,Other,3,4,1,1,1,1,2,2,3,3,2,2,3,3
+1,38,Seoul,5,8,Regular,Democratic,4,7,1,4,4,3,2,4,4,2,3,3,4,4
+1,47,Honam,5,3,Regular,Democratic,4,10,0,2,1,1,3,4,4,4,5,4,4,4
+0,47,Honam,5,4,Regular,Conservative,10,0,10,5,4,4,1,1,2,1,1,2,2,3
+1,48,Seoul,5,6,Regular,Democratic,2,8,2,3,3,3,4,4,3,4,3,3,3,3
+1,35,Other,6,4,Regular,Democratic,3,9,0,2,3,4,4,3,3,3,3,3,3,3
+1,59,Seoul,5,5,Other not employed,Other,5,0,5,4,3,3,2,2,1,3,3,2,2,2
+1,63,Seoul,6,6,Other not employed,Conservative,7,0,7,4,4,3,2,2,1,3,3,1,1,1
+1,44,Seoul,5,6,Regular,Other,5,5,5,3,3,3,3,3,2,4,4,3,3,2
+1,42,Seoul,6,10,Regular,Independent,6,3,3,4,5,2,2,3,2,3,3,2,1,2
+1,52,Other,5,6,Regular,Democratic,3,5,0,4,4,3,3,3,4,3,3,4,3,3
+1,45,Yeongnam,5,7,Regular,Other,4,5,0,3,2,2,2,2,4,3,3,4,3,4
+1,46,Yeongnam,5,8,Regular,Conservative,8,2,8,4,3,3,2,2,2,2,2,2,2,2
+1,54,Seoul,5,3,Regular,Independent,5,6,0,4,4,4,2,2,2,3,3,3,3,4
+1,46,Other,5,1,Other not employed,Independent,5,5,0,3,3,3,3,3,3,1,1,3,3,3
+1,33,Seoul,5,6,Regular,Democratic,5,5,5,3,3,3,3,3,1,3,3,3,3,3
+1,60,Other,5,11,Regular,Other,6,2,5,4,4,3,2,3,2,4,3,3,2,3
+1,42,Honam,5,3,Non-regular,Other,4,6,2,4,3,4,2,2,3,2,2,4,4,2
+1,46,Yeongnam,6,4,Regular,Independent,5,5,5,3,4,3,3,3,3,4,3,3,2,3
+1,46,Seoul,4,6,Regular,Democratic,4,7,0,3,3,3,2,2,3,3,3,3,3,3
+1,52,Yeongnam,3,3,Regular,Independent,9,1,5,4,5,5,2,2,1,4,3,2,3,1
+1,56,Seoul,6,5,Regular,Democratic,2,8,0,5,5,2,3,3,4,3,4,4,4,4
+0,29,Seoul,5,5,Regular,Independent,5,4,1,1,1,1,2,3,2,2,2,2,2,1
+0,28,Other,5,7,Regular,Democratic,2,9,1,2,2,1,4,4,4,4,4,4,3,3
+0,48,Other,3,6,Non-regular,Independent,5,0,0,3,3,3,3,3,3,3,3,3,3,3
+0,32,Yeongnam,5,3,Unemployed,Conservative,6,0,2,3,2,3,1,3,1,3,3,4,2,3
+1,44,Yeongnam,5,6,Regular,Democratic,4,10,5,3,4,3,2,2,2,3,3,2,2,3
+0,34,Other,5,6,Regular,Democratic,5,5,0,2,2,2,2,3,4,3,2,4,4,3
+0,41,Other,5,4,Other not employed,Conservative,9,0,5,4,4,4,1,1,1,3,3,2,1,2
+0,29,Seoul,3,9,Other not employed,Conservative,2,6,2,3,2,3,2,2,3,2,2,2,3,2
+0,58,Seoul,4,5,Regular,Independent,5,7,5,3,3,3,2,2,2,2,3,3,3,3
+0,28,Other,6,7,Unemployed,Independent,5,5,5,2,2,2,2,4,3,3,3,3,3,3
+0,51,Yeongnam,5,5,Regular,Conservative,7,6,8,2,1,2,4,5,3,4,3,3,4,3
+0,44,Seoul,5,7,Regular,Democratic,5,7,1,1,2,1,2,3,2,3,3,3,1,1
+0,30,Yeongnam,5,6,Regular,Independent,5,5,5,3,3,3,2,3,2,3,3,2,2,2
+0,53,Yeongnam,3,3,Other not employed,Democratic,1,10,0,4,4,2,2,3,1,4,2,3,3,3
+1,52,Seoul,3,1,Other not employed,Democratic,5,8,0,4,5,2,1,3,4,5,4,4,3,3
+1,30,Seoul,6,6,Regular,Independent,5,4,5,4,4,4,3,2,1,2,2,2,2,3
+1,41,Seoul,6,5,Regular,Democratic,4,4,2,3,2,3,2,3,3,3,3,2,3,3
+1,39,Seoul,5,5,Regular,Democratic,2,8,2,4,4,2,2,2,2,1,1,3,2,4
+0,29,Other,5,4,Regular,Other,0,10,9,3,3,3,1,1,1,2,2,2,3,4
+0,26,Other,4,10,Regular,Democratic,5,5,5,3,2,3,3,3,3,3,3,2,3,2
+1,39,Other,6,7,Regular,Democratic,5,7,3,3,3,3,3,3,3,3,3,3,3,3
+1,38,Yeongnam,5,5,Regular,Other,3,7,0,5,5,5,3,3,4,3,3,4,4,4
+0,52,Seoul,5,6,Other not employed,Democratic,1,8,5,2,2,1,2,4,4,3,3,4,4,2
+1,27,Yeongnam,5,9,Regular,Independent,5,1,0,4,4,4,2,2,3,4,4,3,2,1
+0,40,Seoul,5,8,Regular,Democratic,3,7,0,3,3,3,2,2,2,3,3,4,4,3
+0,43,Other,4,5,Regular,Democratic,3,8,5,3,3,3,3,3,3,3,3,3,3,3
+1,34,Yeongnam,5,6,Regular,Conservative,3,7,6,4,3,3,3,3,3,4,4,3,3,3
+0,43,Seoul,5,6,Other not employed,Conservative,5,5,5,4,3,3,3,3,1,3,3,1,1,3
+1,38,Other,6,4,Regular,Democratic,7,7,0,4,4,3,2,3,4,3,3,3,3,3
+0,52,Other,6,3,Other not employed,Conservative,9,0,6,2,2,2,1,1,2,3,3,2,2,2
+1,37,Yeongnam,6,6,Regular,Democratic,3,8,1,4,3,4,3,3,4,3,3,4,3,3
+0,46,Yeongnam,4,5,Other not employed,Other,6,9,0,2,3,3,1,4,3,2,2,4,4,4
+1,36,Seoul,6,9,Regular,Democratic,5,9,0,4,4,4,1,3,3,3,3,4,3,4
+0,62,Yeongnam,4,9,Non-regular,Conservative,7,0,7,2,3,3,1,2,3,2,3,2,2,1
+1,49,Other,5,6,Regular,Other,1,8,0,3,3,2,2,3,4,4,4,3,4,4
+0,33,Yeongnam,5,3,Regular,Independent,5,5,5,2,3,2,3,3,3,3,3,3,3,3
+0,45,Other,4,4,Regular,Democratic,5,6,5,3,3,4,3,3,2,3,3,3,3,2
+0,37,Other,5,10,Regular,Democratic,0,9,0,3,1,1,3,3,4,4,4,4,4,4
+1,31,Other,6,6,Regular,Democratic,3,7,4,3,3,2,2,3,3,3,3,2,2,2
+1,56,Other,3,4,Non-regular,Democratic,5,6,1,3,3,3,2,2,3,1,2,4,4,4
+1,53,Seoul,5,3,Other not employed,Conservative,7,0,5,3,3,3,1,1,1,3,3,4,2,2
+0,57,Other,6,7,Non-regular,Democratic,4,5,0,4,5,4,2,2,2,2,1,3,2,3
+0,45,Honam,6,9,Regular,Independent,5,0,1,2,2,2,1,1,1,4,4,4,1,3
+0,37,Honam,5,5,Regular,Democratic,3,8,2,4,4,3,2,4,3,4,4,4,3,3
+0,68,Other,3,3,Other not employed,Democratic,5,8,0,3,3,3,2,2,3,2,2,3,3,3
+1,43,Yeongnam,5,3,Regular,Conservative,4,1,5,4,4,4,2,2,1,2,3,2,3,2
+1,39,Yeongnam,5,5,Regular,Other,5,5,0,3,3,3,2,3,3,3,2,4,3,3
+0,29,Yeongnam,5,6,Regular,Independent,5,5,5,3,3,3,3,3,2,2,3,3,2,2
+1,31,Seoul,5,4,Regular,Democratic,2,10,0,5,5,5,4,4,4,3,3,4,4,4
+1,50,Other,3,4,Non-regular,Democratic,2,10,0,2,4,3,2,4,4,4,3,4,4,4
+1,29,Seoul,3,4,Regular,Independent,5,5,5,4,4,4,2,3,3,3,3,3,3,2
+1,45,Seoul,5,6,Regular,Independent,5,4,4,4,4,4,2,2,3,2,3,3,3,4
+1,76,Yeongnam,2,2,Regular,Independent,5,5,5,3,3,3,1,1,4,3,3,4,4,4
+1,32,Seoul,5,5,Self-employed or family,Other,5,1,2,4,4,4,1,1,3,3,2,3,3,2
+1,30,Yeongnam,5,3,Unemployed,Independent,5,5,0,4,3,3,3,3,3,3,3,2,3,3
+0,30,Seoul,5,4,Unemployed,Independent,5,5,3,3,3,3,3,3,3,3,3,4,4,3
+0,33,Seoul,5,3,Regular,Democratic,5,5,0,4,4,4,3,3,3,3,3,3,3,4
+0,48,Other,4,7,Other not employed,Independent,5,5,5,3,3,3,2,2,2,3,3,3,3,3
+0,54,Other,5,11,Other not employed,Democratic,3,8,0,1,2,1,2,2,2,3,3,2,2,3
+1,52,Other,5,7,Regular,Conservative,7,2,9,5,5,4,1,2,2,4,4,4,3,3
+0,62,Yeongnam,3,3,Other not employed,Independent,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,44,Seoul,5,8,Regular,Democratic,2,7,0,5,5,5,2,2,4,2,2,3,1,4
+1,31,Seoul,5,11,Self-employed or family,Conservative,8,3,6,4,3,3,2,2,2,2,1,1,1,1
+1,26,Yeongnam,5,5,Unemployed,Conservative,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,50,Yeongnam,4,4,Other not employed,Democratic,4,6,4,3,2,2,2,2,3,4,2,4,4,2
+1,41,Yeongnam,5,5,Regular,Democratic,3,6,1,3,4,4,4,4,3,2,2,4,3,4
+1,47,Yeongnam,4,5,Self-employed or family,Independent,5,0,5,4,3,4,1,2,1,3,2,3,2,4
+1,34,Yeongnam,5,8,Regular,Independent,3,6,2,3,3,4,3,3,4,3,2,4,4,4
+1,29,Seoul,5,4,Regular,Independent,4,5,2,3,3,3,2,3,3,3,3,3,2,3
+0,35,Yeongnam,5,6,Regular,Conservative,5,6,5,2,3,3,3,4,4,3,3,2,1,3
+0,33,Yeongnam,5,5,Regular,Democratic,2,8,1,3,3,3,2,4,3,3,4,3,3,3
+1,43,Seoul,5,6,Regular,Democratic,3,5,0,4,3,3,3,3,4,4,4,4,3,4
+1,50,Honam,5,9,Regular,Democratic,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,26,Other,5,8,Student,Independent,0,1,0,3,2,1,1,4,2,4,4,4,3,3
+1,45,Other,5,4,Regular,Democratic,4,5,5,3,3,3,3,3,3,3,4,3,3,3
+0,42,Other,4,8,Other not employed,Democratic,5,8,0,4,4,4,4,3,2,3,2,4,2,3
+0,29,Honam,4,4,Unemployed,Democratic,4,5,0,2,2,2,2,3,4,2,3,3,3,4
+0,29,Seoul,5,11,Regular,Conservative,,0,0,3,3,3,3,3,4,2,3,2,3,4
+0,31,Seoul,5,9,Regular,Conservative,9,0,5,1,1,1,2,2,2,3,2,3,4,3
+0,62,Other,4,9,Other not employed,Independent,4,2,5,4,4,3,2,3,3,4,3,2,3,2
+0,33,Other,5,5,Regular,Democratic,4,5,3,4,4,2,2,4,3,4,4,3,2,1
+0,43,Seoul,4,2,Regular,Independent,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,44,Seoul,5,4,Regular,Democratic,0,10,0,1,1,1,2,3,4,3,3,4,4,4
+1,52,Seoul,5,8,Regular,Democratic,5,6,4,3,2,3,3,3,2,3,3,3,2,3
+1,31,Yeongnam,5,7,Regular,Other,5,0,0,3,3,3,1,1,1,3,3,1,1,1
+0,29,Other,4,5,Regular,Democratic,4,3,2,4,4,4,2,2,3,3,2,4,2,2
+0,56,Seoul,3,3,Unemployed,Conservative,5,5,5,3,3,3,1,2,3,2,1,2,3,4
+1,32,Yeongnam,5,3,Regular,Conservative,5,8,7,3,2,1,1,2,3,5,4,2,1,2
+1,28,Other,5,2,Unemployed,Conservative,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,37,Seoul,5,1,Unemployed,Independent,5,3,3,4,4,4,2,3,3,3,2,4,3,3
+1,46,Other,3,2,Other not employed,Other,4,3,1,3,3,3,2,3,2,3,3,3,2,3
+1,55,Seoul,5,5,Self-employed or family,Independent,5,1,4,4,4,4,1,1,1,3,3,1,2,3
+0,40,Seoul,4,8,Other not employed,Independent,5,5,5,3,3,3,2,2,3,2,3,3,3,3
+0,40,Other,5,5,Other not employed,Democratic,5,5,1,2,2,2,2,3,3,2,2,3,3,3
+0,57,Other,5,6,Other not employed,Democratic,5,5,1,3,2,2,2,2,3,3,2,2,2,4
+1,47,Yeongnam,5,8,Regular,Other,7,5,6,3,2,3,2,4,3,3,4,2,3,2
+0,40,Seoul,4,5,Regular,Independent,5,0,5,3,1,2,1,2,1,3,3,4,2,2
+0,63,Honam,3,6,Other not employed,Other,5,3,3,3,3,2,1,2,3,4,3,4,4,4
+0,46,Seoul,3,3,Regular,Independent,5,7,5,3,3,2,3,3,3,3,3,3,3,3
+1,66,Other,1,11,Self-employed or family,Independent,5,5,5,3,3,3,3,3,3,3,3,2,3,3
+1,66,Other,4,4,Non-regular,Conservative,5,5,5,4,4,3,2,2,2,3,2,3,3,3
+1,42,Other,4,6,Regular,Democratic,2,9,0,4,5,4,4,4,3,2,3,3,3,3
+1,48,Other,4,7,Regular,Other,5,4,1,3,2,2,2,2,3,4,4,3,3,4
+1,52,Seoul,3,5,Regular,Independent,,5,0,4,4,3,3,3,1,3,2,4,3,3
+0,29,Yeongnam,6,3,Regular,Democratic,3,7,0,2,1,1,2,2,2,5,4,4,2,3
+1,57,Other,5,5,Regular,Democratic,4,8,1,4,4,3,3,4,3,4,3,4,3,3
+0,32,Other,5,3,Regular,Democratic,6,7,0,4,4,4,3,4,3,4,2,4,2,2
+1,52,Seoul,6,6,Regular,Democratic,2,9,0,3,3,3,2,4,4,3,3,4,4,4
+0,43,Seoul,6,6,Regular,Independent,5,0,5,3,3,3,1,2,2,4,3,2,1,1
+0,39,Yeongnam,4,2,Self-employed or family,Democratic,3,8,4,4,2,3,1,3,4,2,3,4,4,2
+0,66,Other,4,3,Other not employed,Independent,5,6,4,3,3,3,4,3,3,3,3,3,3,3
+1,46,Honam,5,3,Regular,Democratic,0,10,0,3,4,3,3,3,3,4,3,2,3,2
+0,37,Other,3,8,Regular,Independent,5,3,1,2,2,2,2,2,1,2,3,1,1,2
+0,31,Seoul,5,8,Regular,Independent,5,6,3,4,4,3,3,3,2,4,3,3,1,3
+0,43,Seoul,5,6,Regular,Conservative,4,7,7,4,5,4,4,5,3,5,4,4,3,4
+0,31,Other,4,3,Regular,Independent,,5,5,3,3,3,3,3,4,3,3,4,4,4
+1,45,Other,5,10,Regular,Conservative,5,5,5,3,3,3,3,3,2,3,3,2,2,2
+1,36,Other,5,6,Regular,Democratic,2,7,0,5,5,3,2,3,3,3,3,3,2,3
+1,37,Other,5,5,Regular,Democratic,6,5,2,4,4,5,2,3,3,3,2,4,3,2
+0,22,Seoul,5,6,Regular,Democratic,5,6,5,3,3,3,3,3,3,3,3,3,3,3
+1,43,Other,1,1,Other not employed,Democratic,4,8,3,2,2,2,2,3,3,4,3,4,4,3
+0,52,Other,5,4,Regular,Democratic,5,5,3,3,3,3,3,3,3,2,2,3,2,3
+1,43,Other,4,6,Regular,Democratic,3,8,2,3,3,3,4,4,4,4,4,4,2,2
+0,60,Seoul,5,2,Non-regular,Independent,4,2,0,4,3,3,1,3,3,3,3,3,2,3
+1,28,Other,5,5,Non-regular,Democratic,3,7,0,4,4,3,3,3,4,4,3,3,3,2
+0,37,Seoul,5,5,Regular,Democratic,9,8,0,3,3,3,4,3,4,4,3,4,4,3
+1,54,Seoul,6,8,Regular,Democratic,4,9,1,4,3,2,2,4,3,3,3,4,3,4
+0,68,Other,5,1,Other not employed,Other,4,4,3,2,2,2,2,2,2,3,2,3,3,2
+0,30,Other,5,7,Regular,Independent,5,5,5,3,2,3,3,3,1,2,3,2,2,2
+1,48,Yeongnam,5,5,Regular,Democratic,4,8,3,3,3,3,3,3,3,3,3,3,3,3
+1,49,Seoul,5,4,Regular,Democratic,5,8,4,4,3,3,4,3,3,4,3,3,3,3
+0,32,Seoul,4,5,Regular,Independent,3,7,3,2,2,3,2,4,2,3,2,2,3,3
+1,49,Other,5,11,Regular,Conservative,7,4,5,4,4,4,2,3,2,4,3,3,2,3
+1,60,Other,5,9,Self-employed or family,Independent,5,4,4,4,4,4,2,2,1,3,2,3,2,4
+1,48,Other,5,6,Regular,Independent,5,5,4,3,3,3,2,2,3,3,3,3,3,2
+0,47,Honam,5,4,Other not employed,Democratic,5,9,0,3,3,3,3,3,3,3,2,3,2,3
+1,46,Other,5,6,Regular,Conservative,7,1,6,2,1,1,1,2,1,3,3,1,1,4
+0,62,Other,5,6,Other not employed,Other,5,0,0,1,1,1,1,1,4,4,3,4,4,4
+0,39,Yeongnam,6,4,Regular,Independent,5,5,5,3,4,2,2,2,2,3,2,2,2,3
+0,59,Other,5,5,Other not employed,Independent,5,0,5,4,4,4,2,1,1,2,3,2,1,2
+0,30,Other,5,3,Other not employed,Independent,5,5,5,4,4,4,2,2,3,4,3,3,3,3
+0,29,Seoul,5,11,Self-employed or family,Democratic,2,5,0,4,3,4,1,2,2,2,2,4,3,2
+1,36,Other,5,5,Regular,Conservative,10,2,10,5,4,4,1,1,3,1,1,3,3,4
+1,61,Yeongnam,3,7,Regular,Other,6,1,7,5,4,5,1,2,1,4,2,4,4,3
+0,31,Seoul,5,4,Regular,Democratic,5,5,2,2,2,1,2,3,2,2,3,3,4,2
+0,47,Seoul,5,8,Regular,Democratic,4,7,1,2,3,2,2,2,3,3,3,3,2,4
+1,53,Seoul,5,11,Regular,Other,5,3,5,4,3,3,2,2,3,3,3,3,2,2
+0,39,Other,3,2,Non-regular,Independent,5,5,5,3,3,3,2,3,2,2,3,3,2,3
+1,44,Seoul,6,11,Regular,Independent,1,7,1,4,4,3,3,3,3,4,4,3,2,2
+0,36,Yeongnam,6,5,Regular,Conservative,10,0,10,2,5,5,1,1,1,2,2,3,1,1
+0,26,Other,5,7,Regular,Democratic,4,7,7,3,3,2,3,4,3,2,3,2,2,2
+1,31,Seoul,4,3,Regular,Conservative,9,5,8,4,2,2,3,3,4,1,1,3,4,4
+0,38,Seoul,6,7,Regular,Conservative,6,5,5,3,3,2,2,3,2,4,3,3,2,2
+1,49,Other,6,1,Unemployed,Independent,5,5,5,3,3,3,3,3,3,3,3,3,2,3
+0,40,Yeongnam,4,3,Regular,Independent,5,3,3,4,4,2,1,1,1,3,3,3,3,4
+1,40,Yeongnam,6,9,Regular,Democratic,4,3,0,5,5,5,2,2,3,2,3,4,4,2
+1,49,Seoul,5,4,Regular,Conservative,8,1,7,4,4,3,2,2,3,4,4,3,3,3
+0,57,Seoul,5,8,Other not employed,Conservative,9,0,7,4,4,2,1,1,1,3,3,2,2,2
+1,58,Yeongnam,5,11,Regular,Conservative,10,0,10,5,4,4,1,1,1,3,4,1,1,1
+0,56,Other,3,5,Other not employed,Independent,8,2,6,4,4,4,3,3,3,4,3,3,3,3
+1,58,Seoul,3,4,Non-regular,Independent,5,5,5,3,3,3,3,3,3,5,5,3,3,3
+0,40,Yeongnam,4,3,Regular,Conservative,10,0,8,2,1,1,1,1,2,5,5,2,1,2
+1,43,Other,3,1,Other not employed,Independent,5,5,5,5,5,5,1,1,3,3,3,3,3,3
+1,47,Seoul,4,5,Regular,Independent,5,5,5,3,2,3,4,3,2,3,3,2,2,3
+0,54,Yeongnam,5,8,Regular,Independent,5,5,5,3,3,3,1,3,3,4,3,3,3,3
+1,54,Seoul,5,5,Regular,Conservative,7,1,6,4,3,4,2,2,2,4,4,3,3,3
+1,44,Yeongnam,5,5,Regular,Other,5,6,4,3,3,3,2,4,3,3,3,3,3,2
+0,28,Other,5,6,Regular,Independent,5,5,6,2,2,1,4,4,1,3,3,2,2,2
+1,49,Yeongnam,5,11,Regular,Conservative,5,2,2,4,4,3,2,2,2,3,2,3,1,2
+1,43,Other,3,4,Regular,Conservative,7,1,8,4,4,3,2,3,3,3,3,3,2,3
+1,50,Seoul,5,2,Unemployed,Democratic,6,6,0,4,5,3,2,4,4,4,2,4,3,3
+1,52,Other,5,6,Regular,Conservative,5,0,5,3,3,3,1,2,2,2,2,2,2,2
+0,44,Seoul,5,11,Regular,Democratic,7,6,9,4,5,3,4,3,3,3,3,4,3,2
+1,41,Seoul,6,7,Regular,Conservative,10,0,10,4,4,4,2,2,1,3,3,2,1,1
+0,50,Seoul,5,6,Other not employed,Conservative,9,0,6,4,4,2,2,2,1,3,2,2,1,1
+0,26,Other,4,6,Regular,Independent,6,5,5,2,1,1,1,1,2,2,3,3,2,3
+0,41,Seoul,5,9,Other not employed,Conservative,7,5,6,3,3,3,2,2,1,3,3,2,2,2
+1,50,Yeongnam,5,9,Self-employed or family,Conservative,7,0,7,2,2,2,2,2,3,4,3,2,2,3
+1,41,Seoul,4,5,Regular,Democratic,4,5,1,5,4,4,3,3,3,1,2,3,2,3
+1,36,Seoul,5,6,Regular,Democratic,10,10,0,3,3,3,5,5,4,3,3,4,4,4
+0,48,Seoul,5,4,Regular,Democratic,1,8,1,3,3,2,1,2,3,3,3,3,3,4
+0,29,Seoul,5,8,Non-regular,Democratic,2,8,0,1,2,1,3,4,3,3,2,3,3,3
+0,45,Yeongnam,3,4,Other not employed,Democratic,5,7,2,4,4,3,1,3,3,2,3,3,2,3
+0,40,Seoul,5,6,Self-employed or family,Conservative,7,0,5,3,3,3,3,3,1,2,2,2,2,3
+0,49,Other,5,3,Non-regular,Other,1,8,0,2,3,4,2,4,4,4,2,4,4,3
+1,52,Yeongnam,5,5,Regular,Democratic,2,8,6,2,3,2,3,4,3,4,4,3,3,4
+1,48,Other,4,5,Regular,Democratic,8,5,7,2,3,3,4,2,2,2,3,3,2,2
+0,30,Seoul,4,5,Non-regular,Democratic,1,9,6,5,4,4,3,4,4,3,3,4,3,3
+1,50,Other,5,10,Regular,Democratic,1,7,0,4,4,3,2,3,3,3,1,3,3,2
+0,40,Yeongnam,5,3,Non-regular,Conservative,8,0,10,5,5,5,1,1,1,1,1,1,1,4
+1,49,Other,5,9,Regular,Independent,5,2,3,4,4,3,2,2,2,3,3,3,3,2
+1,50,Seoul,6,1,Unemployed,Democratic,5,7,0,5,4,4,3,4,4,3,3,4,3,3
+0,25,Seoul,5,10,Regular,Other,8,7,6,3,2,3,3,4,2,4,3,2,2,3
+0,49,Seoul,6,6,Other not employed,Independent,5,5,5,2,2,2,3,3,3,3,3,3,3,3
+1,46,Honam,5,5,Self-employed or family,Democratic,4,7,6,3,2,3,4,2,2,4,2,2,3,2
+0,46,Other,5,2,Non-regular,Independent,5,1,1,3,3,3,2,3,3,3,3,4,2,3
+0,51,Other,5,4,Other not employed,Independent,2,10,0,2,2,2,2,4,4,4,3,4,4,4
+1,28,Seoul,5,6,Regular,Democratic,2,9,6,2,3,2,4,4,3,3,2,3,3,3
+1,33,Yeongnam,5,7,Regular,Conservative,7,6,7,3,3,3,3,3,2,2,3,2,3,3
+1,59,Seoul,5,11,Regular,Conservative,0,0,10,5,5,5,1,1,1,5,4,1,1,4
+0,41,Honam,5,1,Unemployed,Democratic,4,5,3,3,3,2,2,3,3,3,3,2,3,2
+0,39,Other,5,5,Other not employed,Independent,6,6,4,3,2,3,3,3,2,3,3,3,2,3
+0,40,Yeongnam,4,6,Regular,Other,1,8,3,3,4,2,4,4,2,4,4,3,2,3
+1,50,Other,6,7,Regular,Democratic,4,9,1,3,3,3,2,4,4,3,3,3,4,4
+0,31,Seoul,5,11,Regular,Democratic,5,4,0,2,2,2,2,3,3,3,2,4,3,2
+1,26,Other,5,4,Student,Democratic,6,6,0,3,4,3,3,4,4,4,4,4,4,4
+1,28,Honam,5,1,Unemployed,Conservative,,5,5,3,3,3,1,1,2,2,3,2,2,2
+0,44,Seoul,5,11,Regular,Conservative,8,2,6,3,3,3,3,3,1,2,3,1,1,1
+1,44,Other,4,1,Non-regular,Democratic,5,5,0,5,4,4,1,4,2,3,3,3,1,3
+1,46,Other,5,2,Regular,Independent,5,5,5,3,3,3,2,2,2,3,3,1,1,1
+0,27,Yeongnam,5,8,Regular,Democratic,3,5,0,3,3,2,2,3,4,3,3,4,4,4
+1,47,Seoul,5,8,Regular,Conservative,6,5,5,3,3,3,3,2,2,3,3,2,3,3
+1,48,Other,5,7,Regular,Democratic,5,10,0,3,3,4,4,4,4,4,4,3,4,4
+1,38,Yeongnam,4,11,Self-employed or family,Democratic,5,9,5,5,5,4,1,1,3,3,3,3,2,3
+1,49,Other,5,6,Regular,Democratic,5,10,0,4,4,4,5,5,4,3,4,4,4,4
+1,47,Honam,6,5,Regular,Democratic,3,10,0,4,5,3,4,4,4,2,2,3,3,4
+1,49,Other,5,4,Regular,Democratic,4,7,2,3,3,3,2,3,3,3,3,3,3,3
+1,48,Seoul,6,6,Regular,Democratic,4,7,5,3,4,4,2,2,2,4,2,4,3,3
+1,57,Other,5,7,Regular,Democratic,3,5,1,3,3,3,2,3,3,3,3,3,3,3
+1,21,Seoul,3,4,Student,Democratic,6,1,1,4,4,4,2,3,2,3,2,3,2,2
+1,53,Yeongnam,6,5,Regular,Democratic,3,7,0,4,4,4,2,2,3,4,4,4,3,3
+1,28,Seoul,6,3,Student,Other,5,2,1,2,2,2,1,1,3,3,3,3,1,1
+1,25,Other,5,6,Student,Democratic,3,7,4,5,5,5,1,1,1,1,1,1,1,1
+0,33,Seoul,5,5,Regular,Independent,,8,8,3,3,3,3,3,3,3,3,3,3,3
+0,62,Seoul,4,9,Other not employed,Conservative,5,5,5,4,3,3,3,3,3,5,4,3,2,3
+0,41,Seoul,5,10,Regular,Other,5,0,3,4,2,2,1,2,2,4,4,3,2,3
+1,49,Seoul,5,10,Regular,Democratic,2,7,3,4,3,3,2,2,3,3,3,3,3,2
+1,31,Other,5,5,Regular,Independent,5,0,0,5,5,5,1,2,1,3,3,2,2,3
+1,48,Other,3,3,Non-regular,Other,2,5,0,3,4,3,4,4,3,4,3,4,4,2
+0,36,Seoul,5,9,Regular,Democratic,5,8,0,3,4,4,2,4,3,3,3,3,2,3
+1,57,Seoul,4,7,Regular,Other,3,1,3,4,4,3,2,2,2,3,2,4,3,4
+1,48,Other,5,10,Regular,Conservative,6,1,5,3,2,2,2,2,1,2,3,3,2,1
+0,45,Seoul,6,7,Regular,Other,6,0,4,2,1,1,1,1,1,3,3,2,3,2
+0,39,Yeongnam,5,3,Self-employed or family,Other,6,7,0,3,3,2,3,4,4,4,4,4,3,3
+0,36,Other,5,9,Self-employed or family,Democratic,3,8,0,5,5,4,3,2,2,3,3,4,3,4
+0,27,Seoul,5,5,Regular,Democratic,3,10,0,1,1,1,1,1,2,5,1,4,4,1
+1,48,Seoul,5,4,Regular,Independent,5,0,2,3,3,3,1,1,3,4,3,2,3,4
+0,45,Other,5,8,Regular,Democratic,5,7,2,3,3,2,2,2,3,3,3,3,2,2
+0,43,Yeongnam,4,3,Self-employed or family,Democratic,5,5,5,3,2,3,3,3,2,3,3,3,3,3
+1,29,Other,3,1,Other not employed,Independent,5,6,6,3,3,3,1,2,3,3,3,3,2,2
+1,32,Other,4,3,Unemployed,Democratic,0,10,0,4,3,3,4,2,3,1,1,4,4,4
+1,42,Yeongnam,4,5,Regular,Democratic,5,7,3,4,4,4,3,4,2,3,2,4,3,3
+0,41,Other,5,7,Other not employed,Independent,5,7,7,2,3,2,4,3,3,3,2,3,4,4
+1,42,Seoul,4,5,Regular,Democratic,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,42,Seoul,6,11,Regular,Democratic,2,7,8,4,2,3,3,3,3,3,3,3,2,3
+1,46,Other,5,2,Non-regular,Independent,5,5,5,3,3,3,3,4,3,3,3,3,2,3
+0,37,Seoul,5,11,Regular,Democratic,3,6,0,2,2,2,3,4,3,2,2,3,4,4
+1,56,Seoul,5,6,Regular,Democratic,2,2,5,3,4,3,2,4,3,4,3,4,3,3
+1,29,Yeongnam,5,1,Student,Conservative,7,0,5,5,5,3,1,1,1,2,2,1,1,1
+0,64,Seoul,3,6,Non-regular,Democratic,3,10,1,2,3,3,2,3,4,3,4,4,4,4
+1,65,Yeongnam,2,3,Non-regular,Other,5,2,3,4,4,2,2,3,1,4,5,4,4,4
+1,22,Other,5,4,Regular,Democratic,5,6,5,3,3,3,3,3,3,3,3,3,3,3
+0,76,Other,2,3,Other not employed,Democratic,2,9,3,4,4,4,2,3,3,2,2,3,4,3
+1,49,Other,5,4,Regular,Democratic,2,9,4,4,4,2,2,4,3,3,3,3,3,3
+0,36,Seoul,5,6,Regular,Democratic,4,5,5,2,2,1,2,3,3,3,3,4,3,4
+1,39,Yeongnam,6,4,Regular,Democratic,9,8,4,4,3,4,2,4,2,4,4,3,3,3
+1,44,Seoul,3,5,Other not employed,Conservative,10,0,10,3,3,3,5,5,1,1,5,1,1,1
+1,68,Yeongnam,3,3,Non-regular,Other,4,0,5,4,4,3,1,1,1,2,1,3,1,2
+1,43,Honam,3,5,Regular,Democratic,3,8,4,3,3,3,2,3,3,3,3,4,3,3
+1,50,Honam,5,4,Regular,Independent,1,5,0,4,3,3,3,3,3,3,4,3,3,3
+0,40,Other,5,3,Other not employed,Independent,5,5,5,3,3,3,2,3,3,3,3,3,3,3
+1,51,Other,5,6,Regular,Democratic,3,9,3,3,3,3,2,2,4,4,3,4,4,4
+1,48,Seoul,5,4,Regular,Democratic,1,9,4,3,3,4,3,4,3,4,3,3,4,3
+1,52,Seoul,6,9,Regular,Democratic,0,8,5,5,4,4,2,3,4,3,3,4,4,4
+1,43,Seoul,5,11,Regular,Democratic,6,6,3,4,4,4,2,3,3,4,4,2,2,3
+0,43,Yeongnam,4,2,Other not employed,Independent,10,8,6,1,4,2,4,4,1,3,4,2,4,3
+0,33,Seoul,5,9,Regular,Democratic,3,7,0,3,3,3,1,2,2,4,4,3,1,3
+0,28,Seoul,5,11,Regular,Conservative,10,0,9,3,2,3,1,1,2,2,3,2,2,3
+0,29,Honam,5,1,Student,Independent,5,5,5,3,3,3,3,3,2,3,3,3,2,3
+1,45,Other,3,5,Regular,Conservative,9,5,5,2,3,3,3,3,3,2,3,3,3,3
+0,34,Other,4,8,Regular,Independent,2,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,52,Seoul,3,8,Regular,Democratic,5,7,4,4,4,3,2,2,3,2,3,3,3,3
+1,49,Seoul,4,4,Regular,Other,6,0,5,4,4,4,1,1,2,3,4,3,2,3
+0,50,Seoul,4,5,Regular,Democratic,2,9,3,4,4,3,2,3,4,4,4,4,4,3
+1,56,Seoul,6,11,Regular,Conservative,0,0,6,3,4,3,1,1,3,2,3,3,2,4
+1,55,Other,5,11,Regular,Other,0,5,5,5,5,3,3,3,3,2,3,4,4,4
+0,37,Other,3,2,Non-regular,Democratic,5,5,2,2,2,2,3,3,2,3,3,3,2,2
+1,55,Seoul,6,7,Regular,Conservative,7,0,6,4,4,3,3,3,2,3,3,3,3,2
+0,50,Seoul,5,11,Regular,Other,4,0,0,4,4,4,1,1,1,3,2,2,3,4
+0,29,Yeongnam,5,7,Unemployed,Democratic,5,5,5,2,1,1,2,2,2,3,3,2,2,2
+1,43,Yeongnam,5,9,Non-regular,Conservative,7,0,6,4,3,3,3,3,1,3,3,1,1,4
+1,48,Other,5,7,Regular,Conservative,5,2,6,4,4,4,1,2,2,3,4,3,2,4
+1,28,Seoul,5,1,Student,Conservative,7,1,4,5,5,5,1,2,1,4,1,2,1,2
+1,49,Seoul,5,11,Regular,Democratic,5,10,5,3,3,3,3,3,3,3,3,3,3,3
+0,56,Other,3,2,Other not employed,Other,5,4,0,3,3,2,2,2,2,3,2,3,3,3
+0,62,Other,3,4,Regular,Independent,8,5,5,3,3,3,3,3,2,3,3,4,2,2
+1,57,Seoul,3,5,Regular,Independent,5,0,5,3,3,2,1,1,1,2,2,2,2,3
+0,26,Other,5,4,Unemployed,Other,1,4,0,1,1,1,2,3,3,3,3,4,4,4
+1,33,Seoul,5,6,Regular,Other,2,5,4,4,4,4,1,3,3,2,2,4,3,3
+1,41,Yeongnam,5,4,Regular,Democratic,7,7,5,3,2,2,2,2,3,3,3,3,2,2
+0,40,Other,3,3,Regular,Democratic,5,6,5,2,3,4,2,3,4,2,3,3,4,4
+1,65,Other,5,9,Regular,Other,0,9,0,3,3,4,2,2,4,4,4,4,4,4
+1,62,Yeongnam,4,9,Regular,Conservative,6,0,5,1,5,5,1,2,1,3,1,1,2,2
+1,55,Seoul,5,3,Regular,Democratic,6,3,5,2,2,3,1,2,1,2,3,3,2,2
+0,47,Other,5,10,Regular,Democratic,2,6,2,3,3,3,2,2,2,2,3,3,2,3
+0,48,Other,4,8,Other not employed,Independent,5,2,2,2,3,2,2,3,3,3,3,2,3,3
+1,46,Seoul,6,8,Regular,Independent,5,3,0,3,3,3,1,2,4,3,2,4,3,4
+1,51,Other,5,11,Regular,Conservative,6,4,5,5,4,5,2,2,1,3,2,2,1,1
+1,67,Other,5,3,Other not employed,Other,5,1,1,2,2,4,2,1,2,2,4,2,2,2
+0,64,Seoul,5,2,Other not employed,Democratic,2,8,5,2,4,2,2,3,2,4,4,1,2,3
+0,64,Seoul,5,7,Other not employed,Conservative,7,2,7,4,4,4,2,2,3,2,3,3,3,3
+1,36,Seoul,6,5,Regular,Other,4,4,2,4,4,3,2,3,3,3,3,2,3,3
+0,33,Other,4,10,Regular,Democratic,2,9,2,3,3,3,3,5,4,4,4,4,4,4
+0,25,Seoul,5,4,Regular,Democratic,5,5,2,1,1,1,1,2,2,3,4,3,3,2
+1,47,Other,3,2,Other not employed,Democratic,4,8,5,3,2,2,1,2,1,4,2,4,2,1
+1,31,Honam,5,3,Regular,Conservative,8,2,6,4,5,5,3,2,3,2,4,3,2,3
+0,29,Seoul,6,1,Student,Independent,5,4,5,2,4,4,2,3,2,4,4,3,2,2
+1,40,Yeongnam,5,2,Non-regular,Democratic,5,3,0,5,5,5,1,1,2,4,3,4,3,4
+1,60,Other,5,5,Regular,Conservative,6,0,5,5,5,4,1,1,2,3,2,3,3,3
+0,35,Other,5,5,Regular,Independent,4,5,5,3,3,4,1,2,2,3,3,2,2,3
+0,37,Seoul,5,3,Regular,Independent,5,0,1,2,2,2,1,1,1,1,2,2,1,1
+0,45,Other,5,3,Regular,Independent,5,5,4,4,3,2,2,3,2,2,2,3,2,2
+0,38,Seoul,5,10,Regular,Independent,7,0,5,5,5,5,1,1,1,2,1,2,2,1
+0,26,Other,4,11,Regular,Democratic,4,6,4,2,1,1,2,2,2,3,2,4,4,2
+1,34,Honam,4,5,Regular,Democratic,0,10,0,5,5,5,3,4,4,1,1,4,1,2
+1,47,Other,6,8,Regular,Independent,8,3,4,5,4,4,3,3,2,2,3,3,1,1
+0,34,Seoul,4,4,Regular,Democratic,5,7,5,3,2,1,3,3,3,4,4,2,2,3
+1,44,Seoul,5,4,Regular,Other,2,6,3,4,3,3,2,4,2,3,4,3,3,3
+0,31,Yeongnam,5,5,Student,Conservative,6,4,4,4,3,2,2,3,2,4,3,1,2,1
+0,40,Other,4,5,Regular,Democratic,3,5,2,4,4,3,2,2,3,2,3,4,2,4
+1,29,Other,5,8,Regular,Other,5,6,5,4,4,4,2,3,3,4,3,2,2,3
+0,30,Seoul,5,8,Regular,Conservative,8,0,5,2,2,3,2,2,1,3,2,1,1,2
+0,28,Other,4,8,Non-regular,Independent,5,5,5,4,4,3,2,3,2,3,2,4,2,2
+1,49,Seoul,5,7,Regular,Independent,5,5,0,3,3,3,2,2,3,2,2,3,2,3
+1,54,Yeongnam,6,9,Regular,Democratic,2,8,2,3,3,3,2,2,4,4,3,4,4,4
+0,41,Other,4,4,Regular,Democratic,4,9,0,3,3,3,2,4,4,4,2,4,4,4
+0,44,Other,5,2,Non-regular,Democratic,5,6,0,3,3,2,3,4,3,3,3,4,3,4
+1,51,Seoul,3,5,Regular,Other,5,0,0,1,1,1,2,2,1,2,3,4,3,4
+1,50,Yeongnam,4,2,Non-regular,Democratic,5,5,0,3,3,3,3,3,4,1,1,3,3,1
+1,54,Seoul,5,4,Other not employed,Democratic,2,5,0,3,4,3,2,2,4,2,2,3,3,3
+1,39,Seoul,5,7,Regular,Other,5,6,5,3,3,3,3,2,3,3,4,3,2,2
+1,43,Yeongnam,5,3,Regular,Democratic,3,8,0,3,3,3,3,4,4,3,3,4,4,3
+1,59,Seoul,6,5,Regular,Conservative,7,3,6,4,2,3,2,3,3,3,3,3,3,2
+1,61,Honam,6,3,Other not employed,Democratic,1,9,1,2,4,3,4,4,4,3,2,4,3,3
+0,44,Honam,5,6,Regular,Democratic,2,7,0,2,3,2,4,4,3,2,3,3,3,3
+0,49,Seoul,5,5,Non-regular,Independent,5,2,5,3,4,3,1,2,1,3,3,1,2,3
+1,46,Yeongnam,3,1,Other not employed,Democratic,5,5,0,4,4,4,3,3,4,4,4,4,4,4
+1,74,Yeongnam,3,4,Self-employed or family,Conservative,10,0,5,5,5,5,1,1,2,3,3,4,2,4
+0,40,Other,5,7,Non-regular,Independent,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,46,Honam,5,7,Regular,Other,5,7,4,4,4,3,3,3,3,3,3,4,3,3
+1,49,Other,5,3,Non-regular,Other,3,5,0,3,2,2,2,1,4,4,4,4,4,1
+0,33,Seoul,5,3,Unemployed,Other,6,5,3,3,4,3,3,3,3,4,3,3,3,2
+1,39,Other,5,3,Regular,Democratic,4,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,50,Honam,5,5,Other not employed,Democratic,6,6,4,4,4,4,2,3,3,2,3,3,2,3
+0,32,Other,3,4,Regular,Democratic,5,6,1,3,3,4,1,2,1,4,2,3,2,3
+1,47,Seoul,5,6,Regular,Democratic,3,8,2,3,3,2,4,4,2,2,3,3,3,3
+1,38,Other,5,7,Regular,Independent,5,5,5,4,3,3,2,1,3,4,3,3,4,4
+1,44,Other,5,5,Regular,Democratic,4,5,6,4,3,3,4,3,2,3,2,2,3,3
+1,52,Yeongnam,5,5,Other not employed,Democratic,3,7,3,2,3,2,2,4,3,4,4,4,4,4
+0,42,Honam,5,5,Other not employed,Other,5,1,1,3,4,4,2,2,1,2,3,2,1,4
+0,37,Other,5,5,Regular,Other,3,5,0,2,1,1,2,3,3,4,3,3,3,2
+0,34,Other,4,3,Unemployed,Democratic,4,5,0,3,3,3,2,4,3,3,2,3,3,3
+0,39,Seoul,5,7,Regular,Democratic,3,6,0,2,2,2,3,3,3,2,2,4,3,2
+0,41,Seoul,5,6,Regular,Independent,5,5,0,3,2,2,3,2,4,2,3,4,3,3
+1,48,Other,5,9,Regular,Other,5,6,5,4,4,3,3,3,3,3,2,3,2,2
+1,34,Seoul,5,8,Regular,Other,5,5,5,3,4,3,2,2,2,3,3,3,2,4
+1,35,Seoul,5,4,Regular,Democratic,5,7,2,3,3,2,2,3,3,3,3,3,2,3
+1,53,Seoul,6,8,Regular,Democratic,4,7,3,4,4,3,1,1,2,3,2,3,2,3
+0,38,Seoul,5,7,Regular,Democratic,8,8,6,3,3,3,3,3,2,3,3,3,2,2
+1,65,Other,6,5,Other not employed,Conservative,6,0,8,5,5,5,2,1,1,2,2,1,1,1
+1,55,Honam,3,11,Regular,Democratic,5,8,0,3,3,3,3,4,4,3,3,4,3,3
+0,21,Yeongnam,5,7,Student,Conservative,5,0,7,2,3,2,1,1,3,3,2,4,3,1
+0,30,Seoul,5,9,Regular,Independent,5,7,5,3,2,2,3,3,2,4,2,2,3,2
+1,52,Other,5,9,Regular,Democratic,4,10,1,4,3,2,3,4,4,4,4,3,4,3
+1,47,Seoul,5,6,Regular,Democratic,4,7,6,4,4,2,2,3,4,3,3,4,4,3
+1,40,Other,5,5,Regular,Democratic,6,6,5,3,4,4,3,3,3,3,2,2,2,3
+1,74,Yeongnam,5,5,Non-regular,Other,6,0,4,3,3,3,1,3,1,3,3,2,2,3
+0,50,Seoul,5,8,Regular,Democratic,2,8,5,3,3,2,2,2,3,3,3,4,3,3
+0,55,Other,5,5,Other not employed,Conservative,6,4,5,3,3,3,3,3,2,3,3,3,1,3
+1,51,Yeongnam,5,4,Regular,Conservative,10,0,10,4,4,3,1,1,1,4,2,3,1,3
+0,47,Seoul,6,1,Non-regular,Democratic,2,7,6,3,3,3,2,3,4,3,4,3,3,3
+1,29,Other,5,4,Student,Democratic,3,7,4,4,4,3,2,4,2,4,3,2,3,3
+1,42,Seoul,5,6,Regular,Independent,5,5,5,3,3,3,3,3,4,3,3,4,4,4
+1,40,Other,5,11,Regular,Democratic,4,7,0,2,3,2,3,2,2,2,3,3,2,3
+1,39,Other,3,5,Regular,Independent,,0,0,5,5,5,1,1,1,1,1,4,1,1
+0,35,Other,4,2,Non-regular,Conservative,4,6,6,4,4,5,2,3,3,5,5,3,3,3
+0,27,Seoul,4,6,Unemployed,Independent,6,5,0,3,3,3,1,1,2,3,3,2,2,2
+1,58,Seoul,5,8,Regular,Democratic,5,7,3,4,4,3,2,2,3,3,4,2,3,3
+1,43,Seoul,4,3,Regular,Democratic,3,8,0,4,4,2,4,4,4,4,3,4,3,4
+1,36,Other,4,9,Regular,Independent,6,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,35,Seoul,6,10,Regular,Conservative,7,2,8,3,3,3,1,2,1,2,2,2,1,2
+1,29,Other,3,4,Self-employed or family,Democratic,3,4,5,5,4,4,2,1,3,1,3,3,4,4
+0,27,Yeongnam,5,8,Non-regular,Democratic,3,6,0,1,1,1,2,4,3,2,2,3,3,3
+1,55,Seoul,5,10,Regular,Democratic,4,7,2,5,4,4,2,4,4,4,4,3,4,3
+1,45,Seoul,6,11,Regular,Democratic,3,10,0,3,3,3,4,4,4,5,4,4,4,4
+0,43,Honam,5,10,Regular,Democratic,5,8,2,3,2,4,2,2,4,3,3,3,2,3
+0,62,Seoul,3,11,Regular,Conservative,5,4,5,3,3,3,1,1,1,2,3,2,1,3
+0,40,Yeongnam,3,4,Other not employed,Conservative,5,7,6,3,3,3,1,2,2,3,3,2,3,3
+0,46,Other,4,4,Other not employed,Conservative,9,0,10,4,4,3,3,3,3,4,3,4,3,3
+1,47,Other,4,9,Regular,Democratic,5,6,0,5,4,3,1,2,4,4,5,4,4,3
+1,51,Seoul,3,4,Regular,Other,6,5,0,3,3,3,2,2,1,2,2,4,2,4
+1,44,Other,5,10,Regular,Conservative,5,0,8,5,5,5,1,1,3,4,3,3,2,1
+0,37,Seoul,5,4,Regular,Other,2,5,5,4,4,4,3,3,3,3,3,3,3,3
+1,45,Seoul,5,4,Regular,Democratic,2,8,0,4,3,3,2,2,4,3,2,4,3,3
+1,54,Seoul,6,9,Self-employed or family,Democratic,6,6,0,5,5,4,4,4,4,4,2,3,3,3
+0,45,Seoul,5,5,Non-regular,Independent,,5,5,3,3,3,2,2,2,5,2,2,1,1
+0,41,Yeongnam,5,8,Regular,Democratic,2,7,1,3,3,3,2,3,3,3,3,3,3,3
+0,26,Other,5,10,Regular,Independent,5,2,5,1,4,4,2,1,1,2,2,3,3,3
+1,53,Seoul,6,6,Regular,Other,5,5,5,3,3,3,3,3,1,3,3,4,2,4
+1,62,Other,5,5,Regular,Conservative,9,3,8,4,4,3,2,2,3,3,3,3,3,4
+1,41,Other,4,2,Regular,Independent,5,5,4,3,2,2,2,3,3,3,2,3,2,2
+1,45,Seoul,6,9,Regular,Independent,5,5,3,3,3,3,3,3,3,3,3,3,3,3
+1,45,Other,5,3,Other not employed,Democratic,3,5,1,3,3,3,1,3,3,3,3,3,2,3
+0,45,Yeongnam,5,4,Regular,Other,0,9,9,5,1,1,2,5,2,4,5,4,4,4
+1,54,Seoul,6,7,Non-regular,Independent,4,0,0,3,3,3,1,2,3,5,4,3,3,3
+0,69,Seoul,5,4,Other not employed,Independent,2,2,1,3,4,2,2,2,3,1,2,4,1,4
+0,28,Other,4,6,Regular,Democratic,1,8,3,3,3,3,4,4,2,4,3,3,2,3
+0,26,Seoul,6,5,Student,Democratic,3,8,2,4,4,3,4,4,3,4,3,4,4,2
+0,39,Seoul,4,4,Regular,Independent,5,9,0,4,4,3,3,3,4,3,3,4,4,4
+1,33,Yeongnam,5,4,Regular,Democratic,3,7,0,5,5,5,2,2,2,2,2,4,2,2
+1,28,Seoul,3,6,Student,Democratic,3,6,4,3,5,2,3,3,1,4,1,3,2,4
+1,25,Seoul,5,5,Non-regular,Other,1,8,1,4,4,3,3,3,3,3,2,4,4,3
+0,27,Yeongnam,5,4,Regular,Democratic,4,5,0,1,1,1,2,3,2,3,2,4,4,3
+1,48,Other,5,6,Regular,Democratic,4,10,0,4,3,3,2,4,4,2,3,4,3,3
+1,60,Yeongnam,5,6,Regular,Independent,5,3,7,4,3,3,2,3,3,3,3,3,3,3
+1,50,Other,3,5,Regular,Independent,3,6,0,3,3,3,2,2,3,2,3,3,2,3
+1,31,Other,5,2,Regular,Independent,7,5,0,3,1,3,2,3,2,4,3,2,1,4
+1,32,Seoul,6,4,Self-employed or family,Conservative,2,5,3,4,3,3,1,1,3,4,4,3,3,3
+1,28,Seoul,3,1,Unemployed,Democratic,6,5,3,3,4,3,3,3,3,5,3,4,4,4
+1,47,Seoul,4,4,Regular,Conservative,7,5,6,3,3,3,2,3,4,3,3,4,4,4
+1,34,Seoul,6,11,Regular,Conservative,7,0,7,3,3,3,1,1,1,4,3,1,1,4
+0,33,Other,5,6,Regular,Democratic,5,10,0,4,2,2,4,4,3,2,2,4,3,3
+0,24,Seoul,5,10,Student,Independent,5,5,5,3,3,3,1,2,2,3,3,2,1,3
+0,31,Other,5,3,Regular,Independent,5,5,5,3,3,3,2,2,3,3,3,3,3,3
+0,54,Seoul,6,7,Non-regular,Democratic,5,6,7,5,5,4,2,2,2,2,4,3,2,2
+1,54,Seoul,5,7,Regular,Democratic,2,8,2,4,3,4,3,4,3,4,4,2,3,3
+0,36,Yeongnam,4,4,Other not employed,Independent,4,5,4,2,2,2,2,3,3,3,3,3,2,3
+0,38,Honam,5,2,Regular,Other,5,5,0,4,3,3,2,2,3,3,3,4,2,2
+0,35,Seoul,4,7,Regular,Democratic,3,7,2,4,4,4,2,3,3,4,4,3,2,3
+1,37,Yeongnam,5,7,Regular,Democratic,4,7,0,3,3,3,2,2,3,3,3,3,2,3
+1,28,Seoul,4,4,Regular,Conservative,5,0,5,4,3,3,1,1,4,5,5,4,4,4
+0,50,Other,3,3,Regular,Democratic,2,9,0,4,4,2,3,2,2,3,2,3,4,2
+1,28,Other,5,6,Non-regular,Conservative,7,0,4,5,5,5,1,1,1,2,2,3,2,1
+0,41,Seoul,5,4,Unemployed,Independent,6,3,3,3,2,4,1,1,1,3,2,3,1,4
+1,55,Other,5,6,Self-employed or family,Democratic,4,7,5,4,4,3,3,3,2,4,4,2,2,3
+0,25,Seoul,4,6,Regular,Democratic,5,6,3,3,3,4,2,3,2,3,2,3,2,3
+1,45,Yeongnam,4,3,Other not employed,Independent,3,3,2,2,3,4,4,2,3,1,4,3,2,1
+1,28,Seoul,6,7,Regular,Other,5,5,5,4,3,2,2,2,3,5,4,3,3,3
+0,56,Seoul,3,11,Regular,Conservative,7,6,6,3,3,3,2,3,2,4,3,3,2,2
+1,33,Seoul,5,3,Regular,Conservative,6,5,5,3,3,3,3,3,2,3,2,2,1,3
+0,45,Other,6,8,Regular,Democratic,4,10,0,2,2,2,4,5,4,4,4,4,4,4
+1,39,Seoul,5,7,Regular,Democratic,3,7,6,4,4,3,4,4,2,3,4,2,3,2
+1,40,Other,5,10,Regular,Independent,0,5,4,3,3,3,4,2,2,3,3,2,2,2
+1,40,Seoul,6,6,Regular,Democratic,3,7,0,4,3,3,2,2,4,4,4,4,3,3
+1,29,Yeongnam,3,5,Regular,Independent,,5,5,5,5,5,3,3,3,3,3,3,3,3
+1,49,Seoul,5,8,Regular,Other,7,6,5,4,3,4,3,4,2,4,3,3,2,1
+1,43,Seoul,4,3,Regular,Democratic,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,42,Other,5,5,Regular,Independent,5,5,5,3,2,3,2,3,3,3,3,4,2,3
+0,58,Yeongnam,5,3,Non-regular,Democratic,3,5,5,3,3,1,2,2,3,3,3,4,2,3
+1,65,Other,4,5,Regular,Democratic,7,6,2,3,3,4,3,3,3,3,3,4,3,2
+0,42,Other,5,3,Unemployed,Democratic,4,6,1,2,2,2,2,2,3,4,3,3,3,2
+0,29,Yeongnam,4,4,Unemployed,Democratic,2,5,1,3,3,2,3,3,2,3,3,4,2,3
+0,64,Yeongnam,2,3,Other not employed,Independent,5,5,5,3,3,3,3,3,2,4,3,3,3,3
+1,66,Other,5,2,Other not employed,Independent,4,10,0,3,3,3,4,4,4,4,3,4,4,4
+1,38,Other,4,7,Regular,Independent,7,1,5,2,3,3,1,2,3,3,2,2,2,2
+1,54,Seoul,5,3,Other not employed,Independent,5,5,3,3,3,3,3,3,3,3,3,3,3,3
+1,49,Seoul,5,7,Self-employed or family,Independent,3,5,0,4,3,3,1,2,2,3,1,3,2,3
+1,45,Other,6,1,Unemployed,Conservative,6,2,4,3,2,2,2,3,2,3,3,2,3,3
+1,63,Yeongnam,5,6,Other not employed,Conservative,6,3,5,4,3,4,2,1,3,4,3,3,4,4
+0,28,Seoul,4,4,Other not employed,Independent,5,5,5,4,3,3,3,3,4,3,2,4,3,4
+0,42,Other,3,1,Unemployed,Independent,5,5,5,3,3,3,1,2,3,2,3,3,3,2
+0,43,Seoul,5,6,Regular,Conservative,6,8,8,4,3,2,4,3,2,3,4,4,3,2
+0,27,Other,5,6,Regular,Democratic,4,6,6,2,2,1,4,3,2,2,2,3,3,2
+1,29,Seoul,5,7,Regular,Democratic,6,8,9,4,3,4,4,4,2,4,5,3,4,3
+0,38,Yeongnam,5,5,Other not employed,Independent,5,0,0,3,3,3,1,1,2,1,3,2,2,3
+0,61,Seoul,5,6,Regular,Conservative,8,0,10,5,4,4,1,1,4,3,3,4,4,4
+1,36,Seoul,5,3,Non-regular,Independent,6,0,2,5,5,5,1,1,1,2,2,3,1,2
+1,58,Seoul,5,5,Regular,Democratic,3,8,0,2,2,2,2,3,4,4,4,4,4,4
+0,40,Other,6,6,Self-employed or family,Other,4,4,5,3,4,3,3,3,2,3,3,3,3,3
+0,38,Other,5,4,Other not employed,Democratic,6,6,6,3,2,4,3,3,3,1,3,2,3,2
+1,47,Seoul,5,9,Regular,Other,7,5,1,3,5,4,2,3,3,4,3,3,2,2
+1,34,Seoul,5,7,Regular,Democratic,5,5,5,3,3,3,2,3,3,3,3,3,3,3
+1,34,Seoul,5,6,Non-regular,Independent,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,35,Seoul,3,7,Regular,Conservative,5,7,6,3,4,3,3,3,3,4,2,3,3,2
+0,40,Other,5,9,Regular,Independent,5,6,6,4,4,3,2,2,3,4,2,2,4,3
+1,53,Yeongnam,6,9,Regular,Conservative,7,1,6,4,3,3,2,3,2,4,2,3,2,2
+1,48,Yeongnam,4,4,Regular,Conservative,6,6,6,4,4,4,1,1,3,3,2,3,3,2
+1,54,Yeongnam,5,6,Regular,Democratic,1,8,0,2,2,4,1,1,3,3,4,4,3,3
+1,35,Seoul,5,3,Regular,Other,4,0,0,3,3,3,1,1,3,3,3,3,1,2
+1,46,Other,6,3,Regular,Independent,8,3,4,3,3,3,1,2,1,3,3,3,3,3
+0,38,Other,5,4,Other not employed,Democratic,2,9,0,3,3,2,2,2,3,4,3,4,4,2
+1,40,Seoul,5,5,Regular,Independent,3,5,0,5,4,5,2,2,3,3,3,4,1,4
+0,36,Seoul,5,10,Regular,Other,5,1,5,4,4,3,2,3,3,4,4,3,2,2
+0,43,Seoul,5,7,Regular,Democratic,5,5,4,3,3,3,3,3,3,3,3,3,3,4
+1,42,Seoul,5,1,Unemployed,Democratic,3,7,1,5,4,4,3,3,3,3,3,3,3,3
+1,23,Other,5,2,Student,Independent,,5,5,4,4,3,1,2,1,2,3,4,2,2
+0,40,Seoul,4,4,Other not employed,Independent,5,5,5,3,3,2,3,3,3,3,3,3,3,4
+1,52,Other,5,4,Other not employed,Democratic,5,10,0,5,5,5,2,4,4,4,3,4,4,4
+1,62,Other,5,4,Regular,Democratic,4,6,2,4,4,3,3,3,4,2,3,4,4,4
+0,28,Other,5,5,Regular,Conservative,8,4,5,4,4,2,2,2,3,3,3,3,2,3
+0,32,Honam,4,2,Regular,Independent,4,5,5,4,3,2,2,2,2,2,3,2,2,2
+1,62,Other,3,4,Self-employed or family,Democratic,5,6,4,2,2,2,3,4,4,4,4,4,4,3
+1,42,Honam,5,6,Regular,Democratic,5,6,3,3,3,3,3,3,3,3,3,3,3,3
+0,70,Honam,3,2,Other not employed,Democratic,2,10,0,4,4,3,3,2,4,3,3,4,4,4
+0,36,Yeongnam,5,6,Regular,Other,4,5,5,3,3,3,1,2,3,3,3,3,3,3
+1,43,Yeongnam,6,7,Regular,Other,3,3,3,3,3,3,4,3,3,3,4,3,2,3
+1,48,Yeongnam,6,3,Regular,Conservative,6,2,3,3,2,3,2,2,3,4,3,3,3,3
+0,33,Honam,3,6,Other not employed,Conservative,7,5,7,5,4,4,2,3,2,3,2,3,3,1
+0,62,Yeongnam,3,6,Regular,Conservative,5,0,5,4,5,4,1,1,1,1,1,1,1,1
+1,58,Yeongnam,3,7,Regular,Conservative,5,0,5,3,3,3,3,2,2,4,3,3,2,2
+0,61,Seoul,5,3,Other not employed,Conservative,8,3,7,2,2,2,1,1,1,4,3,1,2,4
+1,40,Honam,5,5,Regular,Democratic,3,5,3,3,3,3,3,3,2,5,4,3,3,3
+1,31,Seoul,3,6,Regular,Democratic,5,5,4,3,2,2,3,3,3,3,3,3,2,3
+1,44,Honam,5,4,Regular,Democratic,3,8,0,5,5,5,3,4,3,2,2,3,3,3
+0,46,Yeongnam,5,10,Regular,Democratic,2,10,0,3,3,3,3,4,4,4,4,4,3,3
+1,51,Seoul,5,2,Unemployed,Democratic,4,9,0,3,3,3,3,4,4,3,4,4,4,4
+0,42,Seoul,6,6,Regular,Other,5,5,5,2,2,2,1,2,2,3,2,2,1,2
+0,37,Other,5,6,Regular,Democratic,5,5,5,3,3,1,2,4,3,3,3,3,3,3
+1,49,Seoul,5,5,Regular,Independent,5,5,5,3,3,3,1,3,3,2,2,3,2,3
+1,34,Yeongnam,5,4,Regular,Democratic,6,6,0,4,5,4,3,4,3,2,2,4,3,3
+0,48,Other,5,4,Non-regular,Independent,6,4,6,3,3,3,3,3,3,3,3,3,2,3
+0,59,Yeongnam,5,3,Regular,Conservative,10,0,10,4,4,3,4,3,3,5,3,2,2,2
+1,36,Seoul,4,4,Regular,Democratic,2,9,2,4,3,4,2,3,3,4,3,4,3,3
+1,34,Seoul,5,5,Regular,Conservative,5,5,6,3,3,3,1,2,1,3,3,2,1,2
+1,61,Honam,6,2,Self-employed or family,Conservative,9,0,4,5,4,5,1,1,1,4,1,1,1,4
+0,35,Seoul,5,5,Regular,Independent,,5,5,2,2,2,2,2,1,3,3,3,3,3
+1,46,Other,5,3,Regular,Other,6,5,5,4,4,3,2,3,2,2,3,2,2,3
+0,52,Yeongnam,3,4,Other not employed,Independent,5,5,1,4,4,3,2,3,2,3,3,4,2,3
+1,21,Seoul,3,2,Non-regular,Democratic,0,10,0,1,1,2,3,5,4,5,4,4,4,4
+1,40,Yeongnam,5,1,Non-regular,Independent,,1,0,3,3,3,2,2,2,1,1,1,1,2
+1,35,Yeongnam,5,3,Regular,Democratic,3,9,5,3,2,3,2,3,2,4,4,2,3,2
+1,35,Seoul,5,3,Regular,Democratic,5,7,1,5,4,4,4,4,3,3,4,4,4,4
+1,43,Other,6,4,Regular,Democratic,2,4,3,4,3,3,2,2,3,3,4,2,3,3
+1,44,Seoul,5,8,Non-regular,Conservative,6,0,7,4,5,5,1,1,1,4,3,2,1,3
+0,47,Seoul,5,6,Regular,Democratic,5,9,7,3,3,3,3,3,1,4,3,3,4,3
+0,51,Other,4,5,Non-regular,Democratic,5,7,1,3,2,3,2,2,3,3,3,3,2,3
+1,45,Other,5,5,Regular,Independent,7,7,6,3,2,4,3,3,3,2,3,2,2,2
+0,46,Other,4,5,Other not employed,Democratic,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,60,Yeongnam,5,5,Regular,Other,3,0,2,4,4,4,1,1,1,2,2,4,4,4
+0,41,Other,4,8,Regular,Independent,6,5,6,3,3,2,3,3,2,2,3,2,3,3
+1,40,Yeongnam,4,3,Regular,Independent,5,5,5,3,4,3,3,3,3,3,3,2,3,3
+0,36,Seoul,5,8,Regular,Other,0,7,2,5,5,4,1,1,4,3,3,4,4,4
+0,31,Seoul,5,11,Non-regular,Independent,7,7,9,2,1,1,2,2,2,4,3,3,2,3
+1,38,Other,4,6,Regular,Democratic,3,5,5,4,4,4,3,3,3,2,2,3,2,2
+0,33,Other,5,11,Regular,Democratic,10,10,0,4,2,2,2,4,4,3,3,4,4,3
+0,39,Other,3,6,Other not employed,Conservative,7,2,4,4,4,4,1,1,3,2,2,3,2,3
+0,35,Yeongnam,3,3,Regular,Independent,,5,5,3,3,4,3,3,3,3,3,4,3,2
+0,62,Other,1,11,Regular,Independent,5,5,5,3,3,3,3,3,2,3,2,3,3,2
+1,44,Seoul,4,8,Regular,Other,2,9,1,4,4,4,2,2,3,4,4,4,3,4
+0,60,Yeongnam,3,3,Other not employed,Conservative,9,0,9,5,4,5,2,2,1,4,4,2,1,4
+0,40,Other,5,4,Other not employed,Independent,,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,50,Seoul,5,8,Regular,Democratic,2,9,0,3,3,3,3,3,3,3,3,4,4,2
+0,28,Seoul,5,10,Regular,Independent,,5,5,4,4,4,2,4,1,2,2,3,3,3
+1,43,Other,6,5,Regular,Other,5,5,4,5,5,5,3,3,3,1,1,3,3,3
+1,42,Seoul,6,6,Regular,Conservative,6,0,5,4,4,2,1,1,2,4,2,2,1,1
+0,42,Other,5,3,Regular,Democratic,1,2,8,2,2,2,1,2,3,3,4,2,2,2
+0,41,Seoul,6,5,Non-regular,Other,6,7,6,3,2,2,3,3,3,3,3,2,3,3
+1,45,Seoul,4,8,Non-regular,Democratic,0,9,0,4,4,2,2,2,4,3,3,4,4,4
+0,29,Yeongnam,5,6,Regular,Democratic,5,6,4,3,3,2,2,2,3,3,3,3,3,3
+1,40,Other,5,6,Regular,Independent,,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,44,Other,5,5,Regular,Democratic,3,7,0,3,3,3,3,3,3,2,2,3,3,3
+0,45,Other,5,4,Self-employed or family,Democratic,8,8,4,4,4,5,1,1,3,3,2,3,3,2
+1,54,Other,5,6,Regular,Conservative,5,4,5,3,4,3,2,2,3,2,3,3,2,3
+0,39,Yeongnam,6,3,Regular,Independent,3,7,0,1,1,1,2,2,2,2,1,4,1,2
+1,40,Seoul,5,5,Regular,Conservative,8,3,7,2,3,3,2,2,2,4,3,3,2,2
+1,30,Other,5,3,Regular,Democratic,4,5,5,2,2,2,2,2,2,3,3,3,3,2
+0,31,Honam,5,7,Regular,Independent,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,46,Other,6,8,Regular,Independent,5,5,5,3,3,3,4,3,3,3,4,3,2,3
+1,39,Yeongnam,5,3,Regular,Conservative,6,5,5,3,3,3,3,3,3,3,3,2,3,3
+0,52,Yeongnam,5,5,Other not employed,Other,5,5,0,4,4,2,2,2,3,3,3,3,2,3
+0,32,Seoul,5,3,Self-employed or family,Other,5,3,3,2,2,2,2,2,3,4,4,2,2,3
+1,49,Other,5,7,Regular,Democratic,2,7,4,4,4,3,2,2,3,2,3,4,4,4
+1,38,Honam,4,2,Regular,Democratic,5,10,5,5,5,5,3,3,2,5,5,2,2,2
+1,49,Seoul,5,4,Regular,Other,1,5,0,4,3,2,2,2,4,4,3,4,4,4
+0,37,Seoul,5,9,Regular,Democratic,3,6,5,4,4,4,3,3,3,3,4,2,2,2
+0,59,Other,5,3,Other not employed,Democratic,5,5,1,3,2,3,3,3,3,4,3,2,3,2
+1,35,Honam,5,5,Regular,Democratic,1,5,5,3,4,3,2,3,3,2,4,2,3,2
+0,27,Seoul,5,3,Non-regular,Democratic,5,3,5,4,3,2,4,3,3,3,2,2,2,3
+1,39,Seoul,4,10,Self-employed or family,Conservative,7,0,6,5,5,4,1,1,3,1,1,2,1,4
+1,46,Seoul,6,1,Non-regular,Democratic,3,7,3,3,3,3,2,3,3,3,3,3,2,3
+0,67,Honam,3,6,Other not employed,Independent,5,0,2,3,3,2,1,1,1,3,3,3,1,2
+1,38,Seoul,6,5,Regular,Independent,2,5,6,3,4,3,3,3,3,3,3,3,3,3
+1,51,Other,5,8,Regular,Conservative,5,7,6,2,4,3,3,3,4,2,4,3,2,2
+0,34,Other,4,7,Regular,Democratic,2,10,2,4,5,2,3,3,3,2,4,4,4,2
+0,29,Seoul,5,6,Non-regular,Democratic,5,5,5,3,3,2,3,3,4,1,3,4,4,4
+0,46,Honam,4,7,Other not employed,Democratic,2,8,4,3,2,3,4,4,3,3,3,2,2,2
+0,48,Seoul,3,3,Regular,Independent,5,4,4,4,4,2,2,2,3,2,2,2,2,2
+1,65,Honam,5,5,Regular,Other,5,1,5,3,5,5,1,1,1,2,2,3,2,4
+1,46,Seoul,4,4,Regular,Democratic,5,6,5,3,4,3,2,2,3,2,3,4,3,4
+0,28,Other,5,9,Regular,Democratic,4,6,3,3,2,2,2,3,3,4,2,3,3,2
+0,38,Other,3,5,Regular,Independent,5,5,5,3,3,3,2,2,2,2,2,3,2,2
+1,45,Other,5,4,Regular,Other,4,5,0,4,4,4,1,2,4,3,3,4,2,1
+1,43,Other,5,4,Regular,Democratic,3,5,3,4,3,4,2,3,2,2,3,3,2,3
+1,50,Seoul,6,8,Self-employed or family,Democratic,5,8,0,5,5,5,4,3,4,3,2,4,4,4
+1,44,Seoul,6,11,Regular,Democratic,2,3,0,4,4,4,2,2,3,3,4,2,1,4
+0,36,Other,5,6,Regular,Democratic,4,7,3,3,4,2,2,3,3,4,4,2,2,2
+0,41,Seoul,6,11,Regular,Democratic,5,5,0,3,4,2,2,3,2,2,2,3,2,3
+1,55,Seoul,5,4,Regular,Democratic,2,8,0,2,4,4,3,3,4,3,2,4,4,4
+0,25,Other,5,4,Student,Democratic,3,7,2,2,2,1,3,4,3,2,2,3,3,3
+0,39,Seoul,6,8,Regular,Democratic,3,7,4,3,3,3,3,2,2,3,3,2,3,3
+0,28,Other,4,3,Other not employed,Democratic,2,7,5,3,3,3,3,2,2,3,3,2,2,2
+1,25,Seoul,4,6,Regular,Democratic,2,8,2,3,3,3,2,2,3,3,3,3,3,4
+1,48,Seoul,6,6,Regular,Democratic,7,6,0,4,4,3,3,3,4,2,3,4,4,4
+0,30,Seoul,3,3,Regular,Democratic,9,6,9,4,3,3,4,4,4,3,3,4,3,4
+0,45,Seoul,5,8,Regular,Democratic,1,9,0,1,1,2,4,4,3,3,2,3,4,3
+0,59,Seoul,3,9,Other not employed,Democratic,3,9,0,4,4,4,2,2,2,3,3,3,3,3
+1,63,Other,5,9,Regular,Conservative,7,3,6,1,5,4,1,1,2,2,1,3,3,4
+0,52,Yeongnam,5,7,Other not employed,Other,5,4,5,2,2,3,3,3,3,4,3,2,2,3
+0,66,Yeongnam,2,1,Non-regular,Independent,,5,5,3,3,3,1,2,1,1,4,1,2,2
+1,40,Other,5,5,Regular,Other,5,7,5,3,3,2,2,3,3,3,3,3,3,4
+0,45,Other,6,7,Self-employed or family,Independent,5,5,0,3,3,3,3,3,4,3,3,4,3,3
+1,45,Other,5,7,Regular,Democratic,3,8,2,4,4,3,2,4,1,2,2,4,4,2
+1,38,Seoul,5,4,Regular,Democratic,3,8,1,3,3,2,2,2,3,3,2,4,4,4
+0,36,Other,5,8,Regular,Independent,5,5,5,4,3,3,2,3,3,3,3,2,3,3
+1,44,Yeongnam,6,11,Regular,Independent,5,5,5,3,3,3,2,2,2,4,3,2,2,2
+0,34,Other,5,7,Regular,Independent,3,7,3,4,4,2,2,3,2,3,2,3,2,2
+1,54,Yeongnam,5,7,Regular,Conservative,5,3,9,4,3,4,2,3,4,2,4,2,3,3
+0,26,Other,4,3,Student,Conservative,7,1,7,4,4,3,2,1,1,3,1,3,3,1
+0,37,Seoul,6,8,Regular,Conservative,7,0,7,2,2,1,1,2,1,2,2,1,1,2
+1,60,Other,4,1,Other not employed,Democratic,5,8,2,2,3,2,2,3,3,3,3,4,3,3
+0,44,Seoul,5,4,Regular,Democratic,3,10,0,2,2,1,3,3,4,4,3,4,4,3
+0,52,Seoul,5,8,Non-regular,Other,2,9,1,2,2,2,2,4,4,4,4,3,3,3
+0,36,Other,5,6,Regular,Conservative,7,4,8,3,2,4,4,2,4,2,5,2,3,4
+1,36,Seoul,5,6,Regular,Democratic,5,5,3,4,4,3,2,3,3,4,4,3,2,3
+1,51,Seoul,5,8,Regular,Other,4,3,0,3,3,2,2,2,4,5,5,4,4,4
+1,48,Other,6,7,Regular,Conservative,6,6,6,4,3,2,3,4,3,2,3,3,3,3
+0,74,Other,3,2,Other not employed,Independent,6,6,6,2,2,2,3,4,3,3,3,3,2,3
+0,52,Yeongnam,6,5,Self-employed or family,Conservative,6,3,6,3,3,3,2,3,1,2,2,1,1,1
+0,35,Yeongnam,5,4,Other not employed,Democratic,3,5,0,3,3,3,2,2,3,3,3,3,3,3
+1,22,Honam,5,3,Non-regular,Other,5,0,0,5,5,1,1,1,1,1,1,4,4,1
+1,33,Yeongnam,4,3,Regular,Democratic,0,10,0,5,5,5,2,4,4,4,4,4,3,4
+1,59,Yeongnam,5,3,Non-regular,Other,10,0,5,3,3,3,1,1,1,3,2,3,1,3
+1,29,Other,5,4,Regular,Conservative,5,5,5,3,3,3,2,2,1,2,2,3,2,2
+0,31,Seoul,5,4,Regular,Democratic,2,8,0,2,2,2,4,4,3,2,2,4,4,3
+1,48,Other,5,9,Regular,Democratic,9,9,7,4,3,5,4,5,3,4,4,3,4,4
+0,60,Other,5,10,Regular,Democratic,5,7,5,2,3,3,4,4,2,3,3,3,2,3
+1,42,Honam,5,3,Regular,Other,6,2,7,4,5,5,1,1,2,3,2,2,3,1
+1,54,Seoul,3,8,Regular,Conservative,7,0,2,4,4,4,1,2,2,2,2,3,2,3
+1,51,Seoul,5,7,Regular,Independent,2,8,0,4,4,4,1,3,4,3,2,4,4,4
+0,33,Seoul,3,6,Regular,Independent,5,5,5,2,2,2,2,3,3,3,4,3,3,3
+0,30,Other,3,6,Regular,Conservative,4,3,7,5,5,5,1,1,1,3,4,3,3,2
+1,50,Other,4,2,Non-regular,Democratic,3,8,3,3,3,2,2,4,4,3,3,4,3,3
+1,39,Other,6,3,Non-regular,Democratic,4,7,6,3,3,3,3,3,2,3,3,2,2,2
+1,57,Seoul,5,3,Non-regular,Conservative,6,2,5,4,4,3,2,2,2,4,2,3,2,2
+1,56,Other,5,4,Self-employed or family,Independent,3,1,0,3,3,2,1,1,3,3,3,2,3,3
+1,20,Seoul,5,6,Student,Other,7,2,0,5,3,5,1,1,1,3,3,2,3,2
+1,55,Other,5,6,Regular,Democratic,5,6,5,4,4,4,2,2,3,4,3,3,3,3
+0,36,Other,4,5,Regular,Independent,5,3,3,4,4,3,2,2,2,3,3,3,2,3
+0,60,Other,3,2,Other not employed,Democratic,5,6,4,4,4,4,1,2,2,3,3,3,2,2
+1,37,Seoul,5,8,Regular,Democratic,4,7,0,3,3,3,2,3,2,2,2,3,3,3
+0,46,Other,5,8,Regular,Democratic,7,9,3,2,5,4,1,2,4,2,2,3,2,4
+1,45,Other,5,5,Regular,Other,4,4,6,3,4,3,2,2,3,2,1,2,2,3
+1,64,Yeongnam,3,5,Non-regular,Other,3,3,0,3,4,4,2,2,4,2,3,4,4,3
+1,64,Yeongnam,6,6,Other not employed,Conservative,6,3,6,4,3,3,2,2,2,3,3,3,1,3
+0,26,Other,4,1,Other not employed,Independent,,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,43,Yeongnam,5,4,Regular,Other,0,5,5,5,5,2,2,5,4,4,5,4,3,4
+1,46,Honam,5,6,Regular,Other,4,7,1,3,3,3,3,3,3,4,3,3,3,3
+1,56,Other,3,5,Unemployed,Conservative,9,0,2,5,5,5,1,2,1,1,1,3,3,2
+0,37,Yeongnam,4,1,Regular,Democratic,1,10,0,4,4,4,3,3,3,2,1,4,3,3
+1,46,Yeongnam,5,3,Non-regular,Independent,3,6,0,4,4,4,2,2,3,3,3,3,3,3
+1,44,Honam,5,8,Regular,Democratic,6,6,2,4,4,4,2,2,3,3,2,3,3,3
+1,48,Seoul,6,5,Regular,Democratic,4,8,0,3,3,3,3,3,4,4,3,4,4,1
+1,21,Yeongnam,5,10,Student,Democratic,3,9,7,2,4,3,4,4,2,4,4,3,2,2
+1,72,Yeongnam,5,1,Other not employed,Conservative,5,0,7,2,2,3,2,3,3,2,2,3,2,3
+1,41,Other,5,5,Non-regular,Democratic,2,8,1,4,5,4,2,2,3,4,2,3,4,3
+0,42,Yeongnam,4,6,Regular,Other,5,3,3,4,3,3,1,1,1,2,1,3,4,4
+1,33,Other,5,4,Regular,Conservative,5,1,5,3,2,4,2,3,2,2,4,3,3,2
+0,26,Seoul,5,3,Regular,Democratic,3,7,0,1,1,1,2,2,1,2,1,4,4,3
+1,26,Seoul,3,2,Other not employed,Independent,5,3,4,5,5,5,3,3,2,1,3,2,3,3
+0,28,Seoul,4,3,Unemployed,Independent,5,5,5,3,3,2,3,3,3,3,3,3,3,3
+1,34,Yeongnam,3,11,Regular,Independent,6,3,5,4,4,3,1,3,1,3,3,2,1,3
+0,56,Seoul,5,9,Other not employed,Conservative,5,0,9,4,5,5,1,1,3,4,4,1,1,1
+1,27,Other,5,4,Non-regular,Other,5,3,5,4,3,4,1,1,1,3,2,2,3,4
+1,49,Other,5,5,Self-employed or family,Democratic,5,7,4,4,3,4,4,4,3,2,3,3,3,3
+1,41,Other,4,2,Regular,Other,6,6,7,3,3,4,3,3,3,3,3,3,2,3
+1,50,Other,6,7,Regular,Conservative,7,4,6,4,3,3,3,3,2,3,3,3,3,3
+1,37,Seoul,5,5,Regular,Democratic,5,5,0,3,3,3,2,3,4,4,3,4,3,3
+0,35,Honam,5,6,Regular,Independent,5,5,4,3,3,3,2,2,2,2,3,4,2,2
+1,58,Yeongnam,5,8,Other not employed,Democratic,4,8,3,3,4,4,2,2,3,3,3,3,3,2
+0,63,Other,4,10,Regular,Independent,10,3,2,3,3,3,3,2,3,3,4,3,3,3
+1,30,Seoul,5,8,Regular,Conservative,8,1,8,4,4,4,1,4,1,2,1,2,2,2
+0,49,Seoul,6,6,Regular,Other,4,8,0,2,3,1,2,4,4,3,4,4,4,4
+1,45,Other,6,1,Other not employed,Other,,1,6,2,4,2,2,4,3,3,1,3,4,2
+1,46,Seoul,5,1,Non-regular,Conservative,5,0,5,5,4,3,1,1,3,3,3,3,2,2
+1,53,Other,3,7,Regular,Democratic,4,7,0,5,5,5,3,4,4,4,3,4,4,3
+0,31,Seoul,5,2,Unemployed,Independent,4,6,3,4,3,4,3,3,3,2,2,3,3,3
+1,48,Seoul,6,6,Regular,Other,0,8,0,4,4,5,3,5,4,4,4,4,4,4
+1,60,Other,6,4,Other not employed,Democratic,3,7,2,2,2,3,2,3,4,4,4,4,4,4
+0,30,Other,6,5,Regular,Conservative,9,0,2,2,2,1,2,2,3,4,3,2,2,2
+0,23,Seoul,5,6,Regular,Other,2,6,2,1,1,1,1,2,3,4,3,4,4,2
+0,42,Yeongnam,6,4,Non-regular,Independent,5,7,5,3,2,3,2,3,2,3,3,2,3,3
+0,42,Other,3,3,Other not employed,Democratic,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,51,Seoul,6,10,Regular,Independent,5,0,5,4,4,4,1,2,1,4,4,3,1,2
+1,52,Seoul,3,8,Regular,Conservative,7,0,6,4,4,4,1,1,2,3,3,4,3,2
+0,45,Honam,5,5,Regular,Democratic,3,7,4,2,1,1,3,3,3,2,2,3,3,2
+0,45,Seoul,6,11,Regular,Conservative,5,3,5,4,3,3,1,2,1,2,3,2,1,3
+0,46,Other,5,5,Other not employed,Democratic,5,7,3,4,3,2,3,2,2,2,2,3,2,2
+0,29,Other,5,6,Regular,Democratic,2,9,0,1,1,1,2,3,2,3,2,3,2,4
+1,57,Other,5,5,Regular,Conservative,10,5,6,3,3,3,2,2,2,3,3,3,2,2
+1,70,Yeongnam,3,2,Other not employed,Conservative,7,0,6,2,2,2,1,1,1,4,4,1,2,2
+1,66,Yeongnam,6,3,Other not employed,Democratic,5,5,5,4,4,4,1,1,2,4,3,3,3,3
+0,34,Yeongnam,3,3,Other not employed,Other,10,0,10,3,2,1,2,3,3,2,2,3,2,3
+0,47,Other,5,6,Regular,Democratic,5,6,4,1,2,1,2,4,3,4,3,3,4,2
+1,48,Yeongnam,5,10,Regular,Democratic,2,7,5,4,3,2,3,4,3,3,3,3,2,3
+0,44,Other,5,4,Regular,Independent,5,5,5,3,3,3,3,3,3,3,4,3,3,3
+0,29,Honam,5,2,Other not employed,Democratic,5,5,3,2,2,2,2,3,3,3,3,3,3,2
+1,49,Seoul,5,7,Regular,Conservative,6,0,7,4,5,3,2,2,1,4,2,4,2,3
+1,58,Seoul,3,4,Regular,Conservative,7,5,8,4,4,3,2,4,3,4,4,4,3,4
+1,61,Other,5,8,Regular,Democratic,5,5,5,4,4,4,2,2,3,3,4,3,3,3
+1,30,Seoul,5,11,Regular,Conservative,7,5,5,3,3,3,2,2,3,4,4,3,3,3
+1,47,Other,4,3,Self-employed or family,Independent,,0,6,5,4,3,1,1,1,2,1,2,2,1
+0,35,Seoul,6,8,Regular,Democratic,3,6,5,4,4,3,2,2,2,3,3,2,2,3
+0,53,Seoul,3,7,Regular,Democratic,5,5,4,4,4,3,2,2,3,4,4,3,3,4
+0,43,Seoul,5,6,Regular,Democratic,5,8,0,2,3,2,3,4,4,4,3,3,3,4
+0,62,Other,3,11,Other not employed,Democratic,5,7,0,2,3,2,2,2,3,3,3,3,3,3
+1,46,Other,5,4,Regular,Democratic,,4,5,2,3,4,3,4,3,2,3,2,2,3
+0,37,Seoul,5,5,Regular,Democratic,3,2,5,3,3,4,2,2,3,3,3,2,2,3
+1,50,Yeongnam,6,8,Self-employed or family,Conservative,7,0,6,2,3,3,3,3,3,5,3,2,2,3
+1,48,Honam,4,5,Non-regular,Other,0,5,0,4,4,4,1,3,2,3,3,4,4,4
+0,45,Seoul,6,2,Other not employed,Other,4,0,0,4,4,4,1,2,1,3,4,2,1,4
+1,56,Yeongnam,5,3,Regular,Independent,5,4,5,3,2,2,1,1,1,5,3,3,2,2
+1,50,Other,5,11,Self-employed or family,Conservative,0,8,9,1,5,3,1,1,3,5,5,4,1,4
+0,36,Seoul,5,7,Regular,Democratic,1,8,7,4,5,4,3,3,3,4,2,3,3,4
+1,63,Yeongnam,5,6,Non-regular,Conservative,6,0,7,2,2,2,1,1,1,4,3,3,3,2
+0,38,Yeongnam,5,8,Regular,Democratic,2,2,3,2,1,2,5,5,2,1,2,1,2,1
+0,59,Yeongnam,3,2,Regular,Democratic,7,9,0,2,2,1,3,2,3,4,3,4,4,3
+1,68,Seoul,5,5,Other not employed,Democratic,5,7,3,4,4,4,2,3,4,3,3,3,3,4
+0,47,Honam,4,9,Regular,Independent,5,0,0,3,2,4,1,1,2,1,2,3,3,2
+0,27,Other,5,8,Regular,Independent,,5,5,3,2,2,2,3,3,3,3,3,2,2
+0,39,Seoul,5,11,Other not employed,Independent,8,0,8,4,4,4,1,1,1,4,4,1,1,4
+1,43,Other,5,6,Regular,Other,1,8,2,2,2,2,2,2,2,5,3,4,3,2
+1,61,Other,6,10,Regular,Conservative,5,0,5,3,4,3,1,2,1,3,3,3,2,1
+0,20,Honam,4,4,Student,Independent,,5,5,3,3,3,1,2,3,3,4,3,3,1
+0,35,Seoul,5,7,Regular,Conservative,9,7,8,2,4,3,5,4,2,4,4,3,4,3
+1,35,Seoul,4,6,Regular,Conservative,8,3,8,4,4,4,4,4,2,3,4,3,2,3
+1,49,Yeongnam,5,10,Regular,Democratic,1,9,3,3,3,3,3,4,4,3,3,4,4,4
+0,42,Other,3,4,Other not employed,Independent,5,4,5,4,4,2,2,2,3,3,3,3,2,3
+1,49,Seoul,3,6,Non-regular,Independent,5,5,0,4,4,4,2,4,3,4,3,3,3,3
+0,25,Other,4,1,Unemployed,Independent,,5,5,3,3,3,3,3,4,3,3,4,4,4
+1,36,Other,5,7,Non-regular,Democratic,6,5,0,4,4,5,2,2,2,3,2,4,4,3
+0,32,Yeongnam,5,6,Regular,Independent,4,5,2,3,2,3,2,3,3,3,3,3,2,3
+1,52,Seoul,3,2,Regular,Democratic,2,7,3,2,3,4,2,2,3,3,3,4,3,1
+1,57,Other,5,7,Regular,Conservative,7,1,5,3,4,2,2,2,3,2,2,3,2,3
+0,27,Yeongnam,5,8,Regular,Independent,4,2,2,2,2,2,2,3,2,4,3,3,3,3
+1,35,Other,5,11,Regular,Independent,5,1,5,5,5,4,2,2,1,1,1,1,1,4
+0,30,Other,5,4,Regular,Democratic,4,8,0,1,1,1,3,4,3,3,3,4,4,2
+0,36,Other,5,11,Regular,Independent,5,0,5,4,3,4,1,3,1,2,1,2,2,4
+0,43,Yeongnam,5,4,Regular,Other,6,4,4,2,3,3,3,3,2,3,3,2,1,2
+0,26,Seoul,4,3,Regular,Democratic,5,7,4,2,3,3,2,2,3,4,2,2,3,4
+1,38,Other,5,5,Regular,Other,5,5,1,1,1,1,2,2,4,4,4,4,4,4
+1,41,Seoul,5,3,Regular,Democratic,5,6,5,3,3,3,3,2,3,2,3,3,3,2
+0,47,Seoul,5,9,Non-regular,Democratic,3,10,0,1,1,1,3,4,4,4,3,4,4,4
+0,36,Honam,5,9,Regular,Democratic,4,6,5,3,2,2,2,4,3,2,3,3,2,3
+1,45,Seoul,5,8,Regular,Democratic,3,8,0,3,3,4,2,5,3,4,3,3,3,3
+0,31,Yeongnam,4,6,Regular,Democratic,8,3,4,4,3,3,2,3,3,2,4,2,2,3
+0,21,Seoul,5,3,Student,Democratic,5,5,5,2,2,2,2,2,2,3,3,3,2,3
+1,49,Seoul,5,5,Regular,Other,5,5,3,4,3,4,2,2,4,3,4,4,3,4
+1,45,Honam,5,6,Regular,Democratic,5,5,2,3,3,3,3,2,3,4,3,3,3,3
+0,48,Seoul,5,6,Other not employed,Democratic,2,7,5,3,4,2,2,2,2,4,4,3,3,3
+0,33,Seoul,5,4,Regular,Democratic,0,7,3,1,1,1,4,4,3,3,3,4,3,3
+1,50,Yeongnam,3,3,Regular,Democratic,10,10,0,3,3,3,5,3,4,3,3,4,3,4
+0,36,Other,4,3,Regular,Conservative,10,0,9,5,3,4,1,3,1,2,2,4,2,4
+1,43,Seoul,5,7,Regular,Independent,5,6,5,2,2,2,3,3,2,3,3,3,3,3
+0,48,Seoul,5,8,Non-regular,Independent,5,5,5,3,3,1,1,2,3,3,3,3,1,2
+1,29,Other,3,8,Regular,Democratic,1,9,1,4,2,3,3,4,2,5,4,3,1,4
+0,35,Other,5,8,Regular,Democratic,5,7,2,3,2,2,3,3,3,3,3,4,2,3
+1,53,Seoul,6,10,Regular,Other,5,2,0,3,4,3,1,2,4,3,3,4,4,4
+1,66,Honam,3,3,Other not employed,Democratic,5,5,2,1,4,4,3,4,3,1,1,4,4,4
+1,65,Honam,6,6,Regular,Other,5,2,2,3,3,2,2,2,3,4,3,4,3,2
+0,29,Other,5,4,Regular,Conservative,6,0,4,2,3,3,3,3,3,3,3,3,3,2
+1,40,Seoul,5,6,Regular,Conservative,5,5,5,3,2,3,3,3,3,3,3,3,3,3
+0,22,Yeongnam,5,2,Regular,Democratic,5,6,5,3,3,2,2,2,3,3,3,4,2,2
+1,61,Other,6,6,Regular,Other,2,7,3,4,3,4,3,3,4,4,2,4,3,3
+0,52,Other,4,6,Non-regular,Democratic,5,5,5,4,4,3,1,3,3,2,2,3,3,4
+1,56,Honam,3,5,Regular,Democratic,5,6,2,4,3,3,3,3,4,4,4,4,4,4
+1,43,Seoul,5,6,Regular,Democratic,6,7,1,3,3,2,3,3,2,2,3,3,2,3
+0,52,Other,4,9,Regular,Democratic,10,5,0,3,3,2,2,3,3,4,1,3,3,3
+1,49,Seoul,5,5,Regular,Independent,5,5,6,3,3,3,3,2,2,3,3,3,3,3
+1,38,Seoul,5,5,Regular,Democratic,4,9,0,3,3,3,3,3,3,3,3,2,2,2
+1,65,Other,5,4,Self-employed or family,Democratic,1,9,2,2,2,2,3,4,3,3,4,4,3,3
+1,51,Yeongnam,6,4,Regular,Conservative,6,0,5,4,4,3,1,1,1,3,3,3,2,2
+1,65,Seoul,5,9,Regular,Democratic,7,4,4,3,2,2,3,3,3,4,2,3,2,3
+1,59,Honam,3,2,Regular,Democratic,3,10,0,4,4,4,1,1,4,2,2,4,4,4
+0,51,Seoul,5,8,Regular,Conservative,5,0,5,5,5,5,2,2,2,1,1,3,1,3
+1,51,Other,6,9,Regular,Democratic,1,8,2,5,4,5,2,2,4,4,2,4,3,4
+1,41,Seoul,5,6,Regular,Independent,5,5,5,3,3,3,4,3,3,3,3,3,3,3
+0,28,Other,5,7,Regular,Democratic,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,41,Yeongnam,4,8,Regular,Independent,5,0,0,3,3,3,3,3,3,3,3,3,3,2
+1,45,Seoul,6,5,Regular,Democratic,3,8,4,3,4,3,2,4,4,4,3,4,3,3
+1,38,Seoul,3,2,Regular,Democratic,3,8,3,3,3,2,1,2,3,3,3,3,3,4
+1,50,Seoul,3,5,Regular,Independent,5,2,1,4,4,3,2,3,3,3,3,3,1,4
+0,30,Seoul,4,5,Regular,Democratic,5,6,6,3,3,3,2,2,3,3,4,3,3,3
+0,40,Other,5,7,Other not employed,Democratic,3,5,5,3,3,3,2,3,2,3,4,3,3,2
+0,34,Seoul,5,5,Regular,Democratic,4,6,2,2,1,2,4,4,3,3,3,3,3,3
+0,38,Yeongnam,5,7,Regular,Independent,5,4,3,2,2,2,2,2,2,2,2,3,3,3
+0,40,Seoul,4,7,Regular,Democratic,3,7,1,3,2,1,2,2,4,3,3,4,4,4
+1,44,Other,5,6,Regular,Other,4,8,0,5,5,4,2,2,3,2,2,4,4,4
+1,45,Seoul,5,5,Regular,Democratic,1,8,0,3,4,3,2,4,3,3,3,3,3,4
+0,49,Seoul,5,5,Other not employed,Independent,7,6,3,4,4,4,2,3,3,3,3,3,3,3
+0,49,Yeongnam,5,10,Regular,Democratic,0,10,0,2,3,3,4,4,4,2,4,4,4,4
+0,52,Seoul,5,3,Other not employed,Democratic,5,8,6,3,2,2,2,2,3,4,3,3,3,2
+0,60,Seoul,3,2,Non-regular,Democratic,3,9,1,4,5,3,2,3,2,3,3,4,3,2
+0,78,Seoul,2,1,Other not employed,Democratic,0,10,0,4,3,2,3,4,3,3,3,3,2,3
+0,44,Seoul,5,4,Self-employed or family,Independent,5,5,3,1,2,2,2,3,3,3,2,3,1,3
+1,39,Other,6,4,Regular,Independent,5,5,5,3,3,3,3,3,2,3,3,3,2,2
+0,54,Seoul,5,5,Regular,Democratic,5,6,0,3,3,3,2,3,3,3,3,3,3,3
+1,72,Other,3,6,Non-regular,Democratic,5,6,4,3,3,2,1,3,2,2,3,3,3,3
+0,26,Other,5,3,Regular,Independent,10,0,0,3,3,3,1,1,1,1,1,1,1,1
+0,55,Seoul,3,11,Non-regular,Conservative,7,2,7,3,3,4,2,3,2,3,3,2,2,2
+1,50,Yeongnam,5,5,Regular,Other,4,4,5,4,3,3,3,3,2,2,3,2,2,3
+1,34,Yeongnam,5,4,Regular,Conservative,7,4,6,4,3,4,3,2,2,2,2,2,2,3
+1,50,Other,5,5,Regular,Conservative,9,2,9,4,3,4,2,2,2,2,2,2,3,3
+1,52,Other,5,6,Regular,Independent,5,2,5,3,3,3,1,2,3,4,2,3,2,2
+0,41,Seoul,5,4,Regular,Democratic,2,7,5,2,2,2,2,4,3,3,2,3,3,2
+1,40,Yeongnam,6,7,Regular,Independent,4,5,6,3,4,3,3,3,3,3,3,3,3,2
+0,62,Other,6,7,Other not employed,Other,4,5,6,4,4,5,3,3,1,3,2,1,1,2
+1,53,Seoul,6,1,Unemployed,Democratic,0,10,0,5,5,2,2,2,4,3,4,4,4,4
+0,39,Other,5,6,Regular,Democratic,1,9,0,2,4,2,3,3,3,3,2,3,3,3
+0,29,Yeongnam,4,3,Other not employed,Independent,5,5,5,3,3,4,3,3,2,3,4,3,2,2
+1,51,Yeongnam,6,5,Regular,Conservative,10,7,8,3,2,3,3,3,3,5,5,3,2,3
+1,26,Seoul,3,11,Self-employed or family,Democratic,8,3,3,3,2,4,1,1,2,3,1,3,1,3
+1,29,Seoul,4,3,Regular,Independent,5,5,5,3,3,3,3,3,3,2,2,3,3,3
+1,60,Honam,5,6,Regular,Democratic,1,5,5,3,3,2,2,3,4,2,4,2,3,3
+0,59,Seoul,5,6,Regular,Conservative,10,1,9,2,2,2,2,3,2,4,4,4,3,1
+1,34,Seoul,5,5,Non-regular,Independent,3,8,7,4,3,4,4,4,3,5,3,2,3,2
+1,33,Seoul,5,8,Regular,Independent,7,1,3,3,3,3,1,1,2,3,2,2,2,2
+1,61,Other,3,3,Non-regular,Democratic,2,9,0,4,4,5,2,3,3,3,3,3,3,2
+0,38,Seoul,4,7,Other not employed,Democratic,5,5,6,3,4,3,3,4,2,3,3,2,2,3
+0,55,Seoul,5,6,Self-employed or family,Independent,5,5,4,3,3,3,2,3,3,3,3,3,3,3
+1,59,Other,3,6,Regular,Democratic,2,9,5,3,4,3,2,3,3,4,3,4,3,3
+1,58,Other,5,10,Regular,Democratic,2,7,1,2,2,2,2,3,4,3,4,3,3,3
+1,60,Other,5,4,Other not employed,Independent,7,4,4,2,2,2,1,1,2,3,3,2,1,3
+0,35,Other,3,2,Regular,Independent,5,5,5,3,3,3,3,3,4,3,3,4,2,4
+0,47,Other,3,2,Regular,Independent,5,0,0,3,3,3,1,3,1,1,1,2,1,4
+0,52,Other,6,8,Other not employed,Democratic,3,7,0,2,2,2,2,4,3,3,3,4,2,4
+0,41,Other,4,4,Other not employed,Independent,1,5,3,2,4,3,2,2,3,2,3,3,3,2
+1,50,Honam,3,5,Regular,Democratic,5,10,1,3,3,3,4,4,4,3,3,4,4,4
+0,34,Honam,5,5,Regular,Independent,,5,5,3,3,3,3,3,3,3,3,3,2,3
+0,27,Seoul,5,7,Regular,Democratic,5,5,0,1,1,1,2,2,3,2,2,3,3,2
+1,57,Yeongnam,6,6,Regular,Conservative,8,0,8,4,4,3,2,2,2,4,4,3,2,3
+0,51,Seoul,4,6,Non-regular,Other,5,5,2,3,3,3,2,2,3,3,3,3,3,3
+1,50,Seoul,5,8,Regular,Democratic,5,6,4,3,3,3,2,3,3,3,3,4,3,3
+0,50,Other,5,9,Regular,Democratic,3,9,7,3,3,2,2,2,3,2,2,3,2,3
+1,62,Other,2,9,Other not employed,Conservative,8,0,7,4,5,4,1,1,1,4,3,3,2,2
+1,43,Seoul,5,3,Non-regular,Independent,4,6,1,5,5,5,2,3,3,3,2,4,4,3
+1,50,Other,5,8,Regular,Independent,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,32,Seoul,5,7,Regular,Other,4,5,3,3,3,3,1,1,4,3,3,4,3,3
+0,41,Yeongnam,5,3,Non-regular,Independent,5,5,5,3,3,3,2,2,3,3,3,3,3,3
+1,43,Other,5,8,Regular,Democratic,8,7,5,3,3,3,3,4,2,4,3,1,1,4
+1,44,Other,5,10,Regular,Democratic,0,9,0,3,2,2,1,5,4,3,2,4,4,4
+1,37,Yeongnam,5,6,Regular,Conservative,5,6,7,4,4,3,4,3,2,3,3,3,3,3
+1,45,Honam,5,4,Regular,Democratic,4,9,3,2,4,3,4,3,2,2,4,3,3,2
+0,42,Yeongnam,5,5,Other not employed,Other,6,5,6,2,3,4,3,3,2,2,4,3,3,2
+0,58,Yeongnam,5,8,Other not employed,Democratic,5,8,2,4,4,2,2,3,3,4,3,3,3,4
+1,26,Seoul,4,5,Non-regular,Democratic,3,9,5,4,4,3,4,4,3,4,1,2,2,2
+1,54,Yeongnam,5,11,Regular,Democratic,3,7,0,4,4,4,3,4,3,3,3,4,4,4
+1,49,Seoul,6,3,Regular,Democratic,4,8,5,5,5,4,4,4,3,3,4,3,3,3
+1,62,Yeongnam,5,5,Other not employed,Conservative,8,0,8,5,5,2,1,2,3,4,4,1,1,4
+1,45,Seoul,5,7,Regular,Democratic,5,7,5,4,5,3,3,4,3,4,3,3,4,4
+1,24,Other,5,5,Student,Other,5,5,4,3,3,3,2,2,2,3,3,4,3,2
+1,43,Other,4,7,Regular,Independent,5,0,0,4,3,3,2,2,3,3,3,3,2,3
+0,48,Honam,3,4,Regular,Democratic,5,8,0,3,2,2,2,4,4,3,3,4,4,4
+1,38,Seoul,5,5,Regular,Democratic,4,5,0,3,3,3,3,4,4,3,3,4,4,4
+0,37,Other,6,7,Non-regular,Other,5,4,5,2,2,2,2,2,3,3,4,3,2,3
+1,34,Yeongnam,5,4,Regular,Conservative,8,7,7,3,4,4,3,4,1,3,3,3,2,1
+1,46,Yeongnam,5,6,Regular,Other,2,6,0,2,3,3,2,3,4,4,4,4,4,4
+0,49,Seoul,5,5,Regular,Independent,6,3,5,2,2,2,2,3,2,2,2,2,2,3
+0,46,Other,3,9,Regular,Independent,5,5,5,3,2,3,3,3,3,3,3,2,2,2
+1,38,Seoul,5,9,Regular,Democratic,4,9,7,4,3,3,2,4,4,4,4,4,3,3
+1,52,Other,5,4,Regular,Conservative,7,0,6,5,4,4,1,1,1,1,1,1,1,2
+0,37,Other,5,7,Regular,Democratic,6,9,0,4,3,2,2,2,4,4,2,4,4,3
+1,48,Yeongnam,5,6,Regular,Democratic,4,7,2,3,3,2,2,3,3,4,3,3,4,2
+0,28,Honam,5,2,Unemployed,Democratic,2,8,0,2,3,2,2,3,3,3,4,3,3,4
+1,50,Yeongnam,5,5,Regular,Other,4,5,5,4,3,3,2,3,3,4,3,3,3,3
+1,36,Yeongnam,3,3,Non-regular,Independent,,5,5,3,3,3,3,2,3,1,1,3,3,3
+1,53,Seoul,5,9,Regular,Other,3,5,0,1,1,1,1,1,4,1,5,4,4,4
+0,47,Other,5,8,Regular,Independent,7,4,5,3,4,3,2,2,3,2,3,2,2,2
+1,42,Yeongnam,5,6,Regular,Conservative,6,2,5,5,5,5,2,3,1,3,4,2,2,2
+1,56,Other,5,9,Regular,Democratic,2,9,4,4,3,3,2,2,3,3,2,3,3,2
+1,50,Seoul,5,6,Regular,Democratic,4,4,5,4,3,4,4,4,2,3,3,3,2,3
+1,29,Other,4,5,Regular,Conservative,5,5,5,3,2,2,3,3,3,3,2,2,3,3
+1,23,Seoul,5,4,Regular,Democratic,5,6,5,3,3,3,3,3,3,3,3,3,3,4
+0,41,Seoul,5,8,Regular,Democratic,4,6,1,2,2,2,2,2,3,3,3,3,2,3
+1,52,Honam,6,5,Regular,Independent,4,6,2,3,3,3,2,3,3,4,3,3,2,2
+1,52,Other,5,5,Regular,Democratic,2,8,0,4,3,3,3,4,4,4,4,3,3,3
+0,47,Other,5,6,Other not employed,Democratic,2,8,1,4,3,3,2,4,2,3,3,3,3,1
+0,39,Other,6,10,Regular,Democratic,3,4,0,2,1,2,5,4,4,3,2,4,4,3
+0,46,Seoul,5,9,Other not employed,Independent,6,0,0,5,5,3,1,1,1,1,1,4,1,4
+0,40,Yeongnam,5,3,Regular,Democratic,7,6,7,4,3,3,2,2,2,4,5,3,3,3
+1,42,Yeongnam,5,10,Regular,Democratic,3,8,2,4,4,4,3,4,4,4,3,4,4,3
+0,31,Other,5,8,Regular,Democratic,6,7,6,3,3,3,3,3,3,2,4,3,2,3
+0,46,Yeongnam,3,5,Regular,Independent,5,3,3,3,2,2,4,4,3,2,3,3,2,3
+1,61,Other,5,4,Regular,Democratic,3,9,0,4,4,4,3,2,3,3,3,4,3,3
+0,45,Yeongnam,5,4,Other not employed,Independent,5,5,5,3,3,3,2,2,3,4,3,3,3,3
+1,74,Other,5,1,Other not employed,Conservative,10,0,6,4,4,2,2,3,1,1,1,3,3,4
+1,47,Seoul,3,2,Other not employed,Conservative,7,3,5,3,3,3,3,3,3,2,2,3,2,1
+0,65,Other,3,4,Other not employed,Conservative,8,0,9,3,3,3,1,1,1,4,3,1,1,2
+1,30,Other,3,1,Unemployed,Democratic,4,6,3,3,4,1,1,3,4,4,3,4,4,4
+0,40,Other,5,4,Non-regular,Other,3,7,2,4,3,2,2,4,3,3,3,3,3,3
+0,29,Other,5,2,Non-regular,Democratic,5,3,4,3,3,3,1,1,3,3,2,3,3,3
+1,51,Seoul,3,1,Unemployed,Independent,5,5,5,3,3,3,1,1,4,3,3,4,2,4
+0,29,Seoul,5,9,Self-employed or family,Democratic,5,5,5,3,3,3,3,3,2,3,4,3,2,3
+1,62,Seoul,5,3,Unemployed,Independent,6,1,4,4,5,4,2,3,2,3,1,4,1,3
+0,33,Yeongnam,5,5,Other not employed,Independent,,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,39,Seoul,3,3,Other not employed,Independent,5,6,4,3,3,3,2,3,3,4,2,3,3,3
+1,53,Seoul,5,6,Regular,Conservative,7,0,3,5,5,3,1,2,2,3,3,3,2,2
+0,51,Yeongnam,4,3,Regular,Democratic,5,5,5,5,5,3,4,4,3,3,3,2,3,3
+1,43,Honam,5,5,Regular,Democratic,2,7,3,2,3,2,3,4,4,4,3,3,4,4
+0,26,Other,5,7,Regular,Independent,5,5,5,4,4,4,1,3,3,3,2,3,3,4
+0,60,Other,3,2,Other not employed,Conservative,10,0,10,3,2,2,1,2,2,2,2,1,1,2
+1,57,Honam,6,7,Regular,Democratic,5,4,3,4,3,3,2,3,4,4,3,4,3,4
+0,52,Yeongnam,5,5,Other not employed,Independent,5,5,4,3,4,3,3,2,4,3,4,4,2,4
+0,26,Seoul,4,4,Unemployed,Independent,,5,5,3,3,2,3,3,3,3,3,3,3,3
+1,42,Other,4,7,Regular,Conservative,10,2,7,3,4,3,3,3,2,3,3,2,3,3
+0,50,Seoul,5,8,Regular,Other,7,8,6,4,4,5,3,3,3,4,4,4,2,1
+0,38,Seoul,5,5,Non-regular,Independent,5,3,5,3,3,3,3,3,3,4,4,3,2,3
+0,48,Seoul,5,4,Regular,Independent,5,0,5,3,3,3,1,1,2,4,3,3,2,4
+1,31,Seoul,5,2,Regular,Democratic,3,5,5,3,1,1,4,5,3,1,3,3,3,3
+1,49,Honam,5,7,Regular,Democratic,5,8,6,5,4,4,2,1,1,1,2,3,1,3
+0,30,Other,5,5,Regular,Other,3,4,4,2,2,2,2,4,3,3,2,2,1,1
+1,63,Other,3,4,Regular,Other,4,2,2,4,4,4,2,2,3,4,3,3,3,3
+0,46,Seoul,5,11,Non-regular,Democratic,5,7,3,2,3,2,2,4,3,4,4,3,2,3
+1,28,Yeongnam,5,1,Student,Independent,9,5,5,3,3,3,3,3,2,3,3,3,2,2
+0,76,Seoul,2,3,Other not employed,Independent,,5,5,3,3,2,3,3,3,3,3,3,2,3
+1,37,Seoul,5,9,Regular,Independent,5,5,2,4,3,3,2,2,2,3,3,3,3,2
+1,44,Yeongnam,5,7,Regular,Democratic,4,7,3,4,4,3,3,4,4,3,4,4,3,3
+0,24,Other,5,5,Regular,Democratic,5,5,5,3,3,3,1,1,3,3,3,3,1,4
+0,34,Seoul,6,5,Regular,Independent,10,5,5,3,3,3,2,3,2,3,4,2,1,2
+1,31,Seoul,5,7,Regular,Democratic,4,5,5,3,2,2,2,3,4,3,2,4,4,4
+1,47,Other,5,6,Regular,Independent,5,0,6,3,3,3,3,3,2,3,3,2,2,2
+0,25,Yeongnam,5,5,Non-regular,Democratic,5,6,5,1,1,3,1,2,1,4,3,1,3,1
+1,56,Other,5,8,Regular,Independent,5,6,6,3,3,3,3,2,3,3,3,2,3,3
+1,51,Seoul,5,5,Regular,Democratic,4,6,5,4,4,3,1,2,1,4,3,1,1,3
+1,70,Yeongnam,4,9,Regular,Conservative,8,0,7,4,3,3,1,2,4,2,2,3,2,3
+0,41,Seoul,5,4,Non-regular,Other,3,5,5,4,3,4,1,1,1,2,2,1,1,4
+0,51,Yeongnam,5,2,Regular,Conservative,5,4,3,1,1,1,2,4,3,2,2,4,4,3
+1,38,Other,6,9,Regular,Conservative,6,2,7,4,5,4,2,2,1,4,4,3,1,4
+0,27,Yeongnam,4,6,Unemployed,Independent,5,5,5,3,3,3,3,3,2,3,3,3,3,2
+0,43,Seoul,5,5,Regular,Independent,6,5,5,3,4,3,3,3,2,3,3,3,3,3
+0,27,Other,5,5,Regular,Independent,7,6,1,1,2,2,2,2,3,2,3,3,1,2
+1,48,Yeongnam,5,7,Regular,Democratic,3,8,6,2,2,1,4,3,2,4,3,2,2,3
+0,29,Yeongnam,5,4,Non-regular,Democratic,3,10,0,4,4,5,1,1,2,2,2,3,2,1
+0,38,Other,3,5,Regular,Independent,5,5,5,3,3,3,1,3,3,2,3,3,3,3
+1,46,Other,5,5,Regular,Democratic,6,5,4,3,4,4,2,2,3,4,4,3,3,3
+1,73,Seoul,3,6,Non-regular,Conservative,7,5,6,4,3,3,2,3,3,3,3,3,3,4
+0,32,Seoul,5,3,Regular,Other,0,2,0,1,1,1,3,2,4,5,5,4,4,4
+1,28,Yeongnam,5,3,Regular,Democratic,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,50,Other,3,2,Self-employed or family,Independent,5,7,7,3,2,3,3,3,3,2,4,3,3,2
+0,32,Seoul,5,3,Regular,Democratic,5,6,5,3,3,4,3,3,3,4,3,2,3,3
+1,47,Seoul,5,11,Self-employed or family,Conservative,5,0,8,4,2,3,1,1,3,2,2,1,2,3
+1,54,Seoul,4,4,Regular,Democratic,1,8,2,5,5,5,2,4,3,4,3,4,3,3
+1,25,Seoul,5,1,Other not employed,Conservative,5,5,5,3,3,3,3,3,2,3,3,3,2,3
+1,30,Seoul,5,9,Regular,Conservative,7,3,6,3,3,3,2,2,2,4,3,3,3,3
+1,38,Other,5,4,Regular,Conservative,5,0,4,3,2,4,2,2,2,1,2,3,3,3
+0,28,Seoul,4,4,Regular,Independent,4,5,5,1,2,2,2,3,2,3,3,2,3,3
+1,32,Yeongnam,3,1,Unemployed,Independent,,5,5,3,3,3,2,2,2,3,3,2,2,2
+0,36,Other,4,7,Non-regular,Other,5,3,5,3,4,2,2,2,1,2,1,2,3,2
+1,45,Other,5,3,Self-employed or family,Democratic,3,8,4,4,4,2,2,4,3,4,1,4,3,4
+1,45,Other,5,5,Regular,Other,7,0,8,5,5,5,1,1,1,1,1,1,1,1
+0,28,Other,5,5,Regular,Other,3,6,3,3,2,2,3,4,3,3,3,4,2,2
+1,49,Honam,5,3,Regular,Democratic,5,5,5,4,4,3,2,3,3,4,3,3,3,2
+0,37,Other,5,8,Regular,Democratic,3,7,0,2,2,1,2,3,2,4,2,2,2,2
+0,25,Yeongnam,3,3,Regular,Democratic,2,5,4,3,3,3,3,2,3,3,3,3,3,3
+1,43,Other,5,5,Regular,Independent,5,5,5,3,3,3,3,3,3,3,2,3,3,3
+0,41,Seoul,5,3,Regular,Independent,3,5,2,3,2,3,2,3,3,4,3,3,3,4
+0,30,Seoul,4,4,Regular,Independent,,5,5,3,2,3,2,4,3,3,3,3,3,3
+0,30,Other,4,4,Other not employed,Democratic,3,8,1,1,3,1,2,3,4,4,1,4,2,4
+0,30,Yeongnam,5,4,Regular,Democratic,5,6,6,3,3,3,2,2,1,2,1,3,3,2
+0,29,Seoul,5,1,Student,Democratic,5,5,3,3,3,3,2,2,3,2,2,3,2,3
+1,70,Yeongnam,5,2,Other not employed,Conservative,7,0,6,4,4,4,2,2,2,4,3,2,2,3
+1,35,Other,5,4,Regular,Independent,5,5,0,3,3,3,2,3,3,3,3,3,2,3
+1,39,Seoul,4,5,Unemployed,Democratic,4,5,3,4,4,4,2,3,3,3,3,4,2,3
+0,54,Seoul,6,7,Regular,Democratic,0,10,0,2,3,4,4,4,3,3,4,4,4,3
+1,30,Seoul,5,6,Regular,Democratic,5,5,1,4,4,3,2,3,3,3,2,3,3,3
+1,37,Seoul,3,4,Regular,Independent,5,6,6,4,4,3,2,3,3,5,5,2,2,3
+1,40,Yeongnam,6,11,Regular,Independent,6,5,4,3,3,3,2,2,2,3,3,3,3,2
+0,33,Yeongnam,4,3,Non-regular,Independent,,0,0,3,3,3,3,3,3,3,3,3,3,3
+1,47,Other,5,6,Regular,Independent,5,0,3,3,3,3,3,3,2,3,3,2,2,2
+1,69,Seoul,6,5,Other not employed,Conservative,8,1,7,5,4,3,1,1,3,2,3,3,1,1
+0,35,Other,5,6,Non-regular,Democratic,3,6,1,3,3,3,3,4,3,2,3,3,3,3
+1,44,Yeongnam,4,6,Regular,Independent,5,6,4,3,4,3,2,4,2,4,3,3,2,2
+1,46,Seoul,5,7,Regular,Conservative,7,4,5,3,3,3,2,2,2,2,3,3,2,3
+0,29,Seoul,4,8,Non-regular,Democratic,3,6,0,1,1,1,3,4,4,4,2,3,4,3
+0,62,Seoul,5,5,Regular,Democratic,3,6,0,2,2,4,1,3,4,4,3,3,2,3
+1,65,Other,5,3,Regular,Democratic,4,6,5,3,4,3,2,3,4,4,3,4,3,2
+0,38,Seoul,5,5,Regular,Independent,5,5,5,3,2,3,1,2,2,2,1,2,1,1
+0,44,Seoul,4,6,Regular,Democratic,3,6,1,2,3,2,4,4,3,3,3,3,3,3
+1,46,Other,5,4,Regular,Conservative,5,0,6,4,4,4,2,2,1,3,3,1,1,3
+1,41,Seoul,6,7,Non-regular,Conservative,7,5,5,3,3,3,3,3,3,3,3,3,3,3
+1,48,Seoul,5,7,Regular,Other,1,6,0,2,2,3,2,2,4,4,4,4,4,4
+0,36,Other,5,4,Other not employed,Democratic,2,8,0,3,3,2,3,2,4,3,3,3,3,3
+0,39,Seoul,4,4,Non-regular,Independent,5,6,5,3,3,3,2,2,3,3,4,4,2,2
+1,49,Other,5,4,Self-employed or family,Democratic,5,6,0,3,3,3,3,4,4,4,2,3,3,4
+0,36,Yeongnam,5,3,Other not employed,Democratic,2,7,2,3,2,2,2,3,2,3,3,3,4,2
+0,41,Other,4,9,Regular,Democratic,3,7,1,3,3,3,2,2,3,4,4,3,3,3
+1,40,Seoul,5,4,Regular,Democratic,3,6,3,4,3,3,2,2,2,3,3,3,2,3
+0,42,Yeongnam,6,4,Non-regular,Independent,5,5,5,3,3,4,3,3,3,5,3,2,3,3
+1,63,Honam,4,6,Non-regular,Democratic,1,8,2,5,4,4,2,4,4,3,3,4,3,3
+0,40,Seoul,5,10,Regular,Democratic,1,8,2,3,3,2,3,3,3,2,2,3,2,3
+1,47,Honam,3,3,Regular,Democratic,4,8,3,3,3,3,3,3,3,3,3,3,3,3
+1,32,Seoul,4,6,Regular,Other,5,4,5,4,3,3,3,2,3,3,4,2,2,2
+1,62,Seoul,5,4,Regular,Conservative,10,0,10,4,4,4,1,2,1,2,2,2,2,3
+1,53,Other,5,4,Self-employed or family,Independent,7,0,5,5,5,4,1,1,1,2,2,3,2,4
+1,54,Seoul,3,3,Non-regular,Other,5,4,2,3,4,3,2,2,3,3,3,3,3,4
+0,41,Other,5,8,Regular,Democratic,2,8,1,3,2,2,4,3,3,4,4,3,2,4
+0,59,Other,5,6,Self-employed or family,Conservative,4,3,3,3,3,4,3,3,2,2,4,3,3,3
+0,28,Seoul,5,10,Regular,Independent,4,5,2,2,2,2,2,3,3,3,3,2,2,2
+0,57,Other,3,3,Other not employed,Conservative,5,5,10,1,2,3,3,4,3,4,3,4,3,4
+1,45,Other,5,7,Regular,Democratic,5,7,0,4,4,4,3,4,3,1,1,3,3,2
+1,55,Seoul,5,9,Regular,Democratic,4,7,1,4,5,5,2,3,4,4,3,4,3,4
+0,46,Other,3,2,Regular,Independent,5,5,5,4,4,4,3,3,2,1,2,4,3,2
+1,38,Seoul,5,4,Self-employed or family,Democratic,6,8,7,5,5,5,1,2,1,3,3,1,1,4
+0,38,Other,4,5,Regular,Democratic,5,7,6,2,2,2,2,2,2,4,4,3,2,2
+1,47,Other,5,6,Regular,Democratic,8,7,5,4,3,4,4,5,4,5,4,3,3,4
+1,59,Yeongnam,5,8,Regular,Conservative,8,2,8,3,3,2,2,2,2,3,3,2,1,3
+0,50,Seoul,5,8,Other not employed,Other,3,6,2,3,3,3,3,3,3,3,3,3,3,3
+1,56,Seoul,6,7,Regular,Democratic,4,6,0,3,2,3,2,4,4,4,2,4,3,2
+1,46,Yeongnam,6,4,Regular,Conservative,7,0,5,3,3,3,3,3,1,4,4,1,1,4
+0,43,Honam,5,9,Regular,Democratic,5,8,5,3,3,3,2,2,3,3,2,3,2,2
+1,50,Yeongnam,6,6,Regular,Conservative,8,2,9,5,3,3,2,3,1,4,4,4,2,4
+1,58,Seoul,5,5,Regular,Independent,7,6,6,3,3,3,2,2,3,4,3,3,2,3
+0,55,Other,3,5,Regular,Independent,5,5,5,3,3,3,3,3,3,3,3,3,3,3
+0,54,Seoul,5,6,Regular,Other,5,5,4,2,2,1,1,3,2,2,3,3,2,3
+0,27,Seoul,5,3,Regular,Democratic,4,6,5,2,3,3,2,3,3,3,2,4,4,2
+0,37,Honam,5,2,Unemployed,Independent,5,5,2,3,2,2,2,3,4,3,3,4,3,4
+0,29,Seoul,5,10,Regular,Democratic,4,5,5,3,3,2,3,2,3,3,3,3,3,3
+0,47,Seoul,5,5,Regular,Independent,5,5,5,3,3,2,2,2,3,2,3,3,3,3
+0,48,Yeongnam,5,4,Other not employed,Conservative,9,0,10,3,3,4,4,4,3,3,4,2,2,3
+0,48,Seoul,6,8,Regular,Democratic,4,8,0,4,3,2,2,2,3,4,3,4,4,1
+1,43,Yeongnam,5,8,Regular,Other,6,2,5,5,5,5,1,2,2,3,3,2,2,2
+1,48,Honam,6,5,Non-regular,Democratic,5,5,3,4,4,2,2,2,3,3,4,3,3,3
+1,60,Honam,5,4,Regular,Other,5,5,0,4,4,2,1,2,3,4,4,4,2,1
+1,48,Other,4,5,Regular,Other,5,1,1,3,3,3,2,2,3,3,3,4,4,4
+0,71,Seoul,3,6,Other not employed,Democratic,6,7,5,3,3,3,2,4,3,3,3,3,3,4
+0,27,Seoul,5,6,Regular,Other,3,6,6,4,4,3,3,3,3,2,1,3,3,3
+0,46,Other,4,4,Regular,Democratic,4,7,0,3,3,3,2,2,4,3,3,3,4,4
+0,50,Seoul,3,6,Regular,Other,4,5,4,3,4,3,2,2,3,3,3,3,2,3
+1,46,Yeongnam,5,3,Regular,Independent,5,5,5,3,3,3,3,3,3,3,3,3,2,3
+0,38,Seoul,5,3,Unemployed,Independent,5,5,5,2,2,4,2,2,2,3,3,3,2,3
+1,46,Seoul,6,4,Non-regular,Democratic,2,8,3,4,4,3,3,3,3,4,3,4,3,4
+0,20,Other,5,3,Student,Democratic,2,5,1,3,3,3,2,2,4,4,3,3,3,4
+0,45,Other,4,6,Regular,Independent,5,5,5,3,3,3,2,2,3,3,3,2,3,3
+0,23,Other,5,3,Unemployed,Other,3,6,0,1,1,1,2,1,3,3,4,3,3,2
+1,28,Honam,5,7,Regular,Democratic,5,5,5,4,1,4,2,4,1,4,3,3,2,2
+1,39,Seoul,6,5,Regular,Democratic,5,5,4,3,3,3,2,2,4,4,3,3,2,3
+1,40,Other,5,4,Regular,Democratic,4,6,2,4,4,4,2,2,2,3,3,2,2,3
+0,27,Other,3,6,Unemployed,Independent,5,5,5,3,3,4,3,3,3,3,3,3,3,3
+0,37,Seoul,3,5,Regular,Democratic,3,5,2,4,3,3,1,1,2,1,2,4,1,3
+0,43,Other,5,8,Regular,Democratic,3,5,2,4,3,4,2,1,3,2,3,3,3,4
+0,33,Other,6,2,Regular,Independent,4,5,0,1,1,1,3,4,4,3,3,3,2,3
+0,41,Honam,4,3,Non-regular,Democratic,5,5,1,3,2,3,3,3,2,3,2,3,2,3
+0,42,Other,3,3,Other not employed,Independent,8,4,5,2,2,2,2,2,1,2,3,2,2,3
+1,38,Seoul,5,9,Regular,Democratic,2,9,2,5,5,5,2,4,3,4,3,2,1,2
+0,38,Seoul,4,7,Regular,Democratic,0,10,0,3,3,3,5,5,4,3,4,4,4,4
+1,40,Seoul,4,2,Non-regular,Other,5,4,0,5,4,4,3,3,3,2,3,4,3,3
+0,43,Yeongnam,5,5,Regular,Democratic,3,4,5,4,3,3,2,2,3,2,3,2,3,3
+0,42,Seoul,5,6,Other not employed,Independent,5,5,0,2,2,1,2,3,2,2,3,3,3,3
+0,30,Seoul,5,3,Regular,Independent,5,5,5,3,3,4,3,3,2,4,3,2,3,3
+1,34,Yeongnam,5,4,Self-employed or family,Independent,5,5,5,3,3,3,3,3,3,3,3,3,2,2
+1,58,Yeongnam,4,5,Regular,Democratic,2,8,5,4,4,4,2,2,3,3,3,3,2,3
+0,28,Other,5,5,Unemployed,Other,7,5,5,3,3,3,2,3,2,2,3,3,2,3
+0,33,Yeongnam,5,4,Regular,Independent,5,5,5,2,3,2,2,2,1,2,2,3,3,3
+0,30,Other,4,6,Regular,Independent,5,5,5,3,3,3,2,2,3,3,3,3,3,3
+0,45,Seoul,5,8,Regular,Independent,5,5,5,4,4,3,3,3,4,3,3,4,4,2
+1,68,Other,4,1,Other not employed,Conservative,8,1,9,3,3,3,2,3,1,3,3,3,3,3
+1,51,Seoul,3,4,Regular,Conservative,10,2,7,2,3,4,1,1,3,4,4,4,3,4
+1,64,Other,5,5,Regular,Conservative,7,1,5,2,3,3,2,2,2,4,3,3,2,2
+0,38,Other,4,8,Regular,Independent,6,5,4,3,3,4,3,3,3,3,3,3,3,3
+0,54,Seoul,6,7,Non-regular,Democratic,5,5,6,4,4,3,2,2,3,3,2,2,3,3
+0,31,Seoul,5,6,Regular,Democratic,2,8,0,3,3,3,3,4,4,4,3,4,4,4
+0,32,Other,5,3,Student,Democratic,4,7,5,2,2,2,2,4,3,4,3,3,3,2
+0,40,Other,5,4,Unemployed,Democratic,2,8,0,2,1,1,4,4,3,3,2,4,3,3
+1,41,Seoul,5,4,Regular,Democratic,8,5,8,5,3,4,2,3,3,3,2,4,4,3
+0,52,Seoul,5,11,Regular,Democratic,2,8,5,2,2,2,2,2,2,2,2,3,2,2
+0,56,Seoul,5,7,Other not employed,Democratic,5,7,5,2,2,2,1,1,4,1,2,4,4,3
+0,40,Yeongnam,6,4,Non-regular,Democratic,4,6,1,4,3,3,2,4,3,3,3,3,2,3
+1,32,Seoul,5,9,Regular,Democratic,6,9,0,3,3,3,3,4,3,3,4,3,3,3
+0,50,Yeongnam,3,5,Regular,Independent,6,5,7,3,3,2,3,3,3,1,1,3,2,2
+0,35,Seoul,5,5,Regular,Conservative,5,0,6,3,3,2,2,3,1,3,3,3,3,3
+0,31,Honam,5,4,Student,Democratic,,5,2,2,2,2,2,2,2,3,2,4,1,1
+0,25,Seoul,5,4,Regular,Democratic,7,5,5,3,3,3,3,3,3,3,3,3,3,2
+1,58,Seoul,6,9,Regular,Democratic,4,7,1,3,4,3,3,4,3,5,4,3,3,3
+0,35,Seoul,4,3,Regular,Democratic,4,6,3,2,2,2,4,4,2,3,3,3,2,2
+0,31,Yeongnam,5,4,Regular,Democratic,2,8,0,1,1,1,4,4,3,3,2,3,4,3
+1,43,Other,5,5,Regular,Democratic,3,7,1,3,4,3,3,3,4,3,3,4,3,3
+0,40,Seoul,5,3,Non-regular,Other,2,6,1,1,2,1,3,2,3,5,4,4,3,3
+0,25,Seoul,5,7,Non-regular,Democratic,2,8,1,3,3,3,2,2,3,4,3,3,2,3
+1,37,Yeongnam,5,6,Regular,Conservative,8,5,5,4,3,4,2,3,2,3,3,2,2,3
+1,41,Other,4,7,Regular,Democratic,5,5,5,3,3,3,3,3,3,4,3,3,3,3
+1,40,Yeongnam,5,6,Regular,Democratic,4,8,3,3,3,3,2,2,4,2,3,4,4,4
+0,58,Seoul,3,9,Regular,Other,5,7,7,3,3,3,2,2,3,3,3,3,3,3
+0,33,Seoul,4,5,Regular,Democratic,3,7,3,4,1,3,1,1,2,4,2,4,3,2
+1,41,Other,5,7,Regular,Democratic,5,6,0,5,5,5,4,4,3,4,1,4,4,4
+1,31,Seoul,5,7,Regular,Democratic,4,7,0,3,2,2,2,3,4,4,1,4,3,4
+0,28,Other,5,3,Regular,Democratic,7,5,0,1,1,1,1,2,3,3,4,4,3,4
+0,52,Seoul,5,7,Other not employed,Conservative,8,4,8,4,4,4,2,2,3,2,4,3,3,3
+0,25,Seoul,5,9,Regular,Other,4,7,4,2,1,1,3,3,2,4,2,4,3,3

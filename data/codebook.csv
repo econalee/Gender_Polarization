@@ -1,0 +1,23 @@
+variable,description,values,item_2020,item_2022,item_2025,item_2026,notes
+male,Gender,"1 = man, 0 = woman",SQ1,SQ1,SQ1,SQ1,
+age,Age in years,,SQ2,SQ2,SQ2,SQ2,"Ages 19 and over were sampled in 2020 and 2022, 18 and over in 2025 and 2026"
+region,Region of residence,"Seoul; Yeongnam (Busan, Daegu, Ulsan, Gyeongbuk, Gyeongnam); Honam (Gwangju, Jeonbuk, Jeonnam); Other",SQ3,SQ3,SQ3,SQ3,Recorded as 17 provinces and metropolitan cities in 2020 and 2022 and as 8 regions in 2025 and 2026
+education,Highest level of schooling,"1 = primary school or less, 2 = middle school, 3 = high school, 4 = two-year college, 5 = four-year university, 6 = graduate school",DQ1,DQ1,DQ1,DQ1,Category 1 reads 'elementary school or less' in 2020 and 2022 and 'elementary school' in 2025 and 2026; categories 4 to 6 include current enrollment
+income,Monthly household income,"1 = under 1 million won ... 11 = 10 million won or more, in steps of 1 million won",Q37,Q33,Q71,Q115,"Same brackets in all waves, not adjusted for inflation"
+employment,Employment status,"Regular; Non-regular; Self-employed or family (employer, family worker); Unemployed; Student; Other not employed (homemaker, retired, unable to work, do not know)",DQ3,DQ3,DQ4,DQ4,"Ten original categories, identical in all waves"
+party,"Party identification, leaners included","Democratic; Conservative (United Future Party in 2020, People Power Party from 2022); Other (any other party; the list differs by wave); Independent","Q1, Q1_1, Q1_2","Q1, Q1_1, Q1_2","Q98, Q98_1, Q98_2","Q145, Q145_1, Q145_2","Parties offered: Democratic, United Future, Minsaeng, Justice, People's Party, other (2020); Democratic, People Power, Justice, other (2022); Democratic, People Power, Reform, other (2025); Democratic, People Power, Reform, Rebuilding Korea, other (2026)"
+ideology,Ideological self-placement,0 = progressive ... 10 = conservative; blank = do not know,Q3_1,Q2x1,Q99_1,Q146_1,
+democratic,Feeling toward the Democratic Party,0 = strongly dislike ... 10 = strongly like,Q6_1,Q5x1,Q102_1,Q149_1,
+conservative,"Feeling toward the main conservative party (United Future Party in 2020, People Power Party from 2022)",0 = strongly dislike ... 10 = strongly like,Q6_3,Q5x3,Q102_3,Q149_3,
+reform,Feeling toward the Reform Party (2025 and 2026 only),0 = strongly dislike ... 10 = strongly like,,,Q102_5,Q149_5,Not asked in 2020 and 2022
+hostile1,"Many women seek special treatment, such as preferential employment policies, under the guise of equality",1 = strongly disagree ... 5 = strongly agree,Q59_1,Q51x1,Q95_1,Q142_1,Reversed from the questionnaire. The intermediate categories read 'agree' and 'disagree' in the 2020 and 2022 questionnaires and 'somewhat agree' and 'somewhat disagree' in the 2025 and 2026 questionnaires
+hostile2,Most women interpret even ordinary male remarks or behavior as sexist,1 = strongly disagree ... 5 = strongly agree,Q59_2,Q51x2,Q95_2,Q142_2,As hostile1
+hostile3,Most women do not appreciate men's consideration for them,1 = strongly disagree ... 5 = strongly agree,Q59_3,Q51x3,Q95_3,Q142_3,As hostile1
+econ_past,National economy over the past year,1 = much worse ... 5 = much better,Q45_1,Q41x1,Q85_1,Q130_1,
+econ_future,National economy over the next year,1 = much worse ... 5 = much better,Q46_1,Q42x1,Q86_1,Q131_1,
+north,Government should pursue dialogue and compromise with North Korea,1 = strongly oppose ... 4 = strongly favor,Q67_6,Q52x6,Q43_6,Q75_6,Reversed from the questionnaire
+immigration_economy,Immigrants help the Korean economy,1 = strongly oppose ... 5 = strongly favor,Q24_3,Q18x3,Q56_3,Q100_3,Reversed from the questionnaire
+immigration_society,Immigrants improve Korean society by bringing new ideas and cultures,1 = strongly oppose ... 5 = strongly favor,Q24_6,Q18x6,Q56_6,Q100_6,Reversed from the questionnaire
+redistribution1,Government should act to reduce the polarization of wealth,1 = strongly oppose ... 4 = strongly favor,Q67_3,Q52x3,Q43_3,Q75_3,Reversed from the questionnaire
+redistribution2,Taxes should be raised to expand welfare,1 = strongly oppose ... 4 = strongly favor,Q67_4,Q52x4,Q43_4,Q75_4,Reversed from the questionnaire
+redistribution3,Welfare benefits should go to all citizens regardless of eligibility,1 = strongly oppose ... 4 = strongly favor,Q67_5,Q52x5,Q43_5,Q75_5,Reversed from the questionnaire
