@@ -8,7 +8,7 @@
 - `build_data.py` — how the data files were derived from the original survey files
 - `analysis.py` — the estimates and figures reported in the article and its Supplementary Materials
 - `analysis.R` — the same estimates in R, plus the measurement-invariance tests
-- `results/` — the output of the two analysis scripts
+
 
 ## Running
 
