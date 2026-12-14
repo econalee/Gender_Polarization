@@ -2,4 +2,5 @@
 
 ## Replication Materials
 
-This repository contains the data and replication code for the study of asymmetric gendered political polarization in South Korea.
+This repository contains the data and replication code for the study of 
+"Asymmetric Gendered Political Polarization: Young Men’s Conservatism or Young Women’s Progressivism?"
